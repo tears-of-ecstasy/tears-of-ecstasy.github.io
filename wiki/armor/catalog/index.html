@@ -1,0 +1,567 @@
+<!DOCTYPE html><html lang="en" style="--site-bg-image: url(&quot;/assets/bg/static-bg.webp&quot;); --site-panel-texture: url(&quot;/assets/ui/divider-background.jpg&quot;); --site-divider-image: url(&quot;/assets/ui/divider.svg&quot;)" data-page-title-template="{title} | {name}" data-site-short-name="ZGW" data-astro-cid-z4jru4n3><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="The armor catalog contains spoilers for outfits and item rewards."><meta property="og:title" content="Armor Catalog | ZGW"><meta property="og:description" content="The armor catalog contains spoilers for outfits and item rewards."><meta property="og:type" content="website"><meta property="og:image" content="/assets/logo/zgw-logo-master.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/assets/fonts/HyliaSerifBeta-Regular.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="/assets/fonts/BOTW-Cracked.woff" as="font" type="font/woff" crossorigin><title>Armor Catalog | ZGW</title><script>
+      document.documentElement.classList.add("zgw-starting");
+      window.__zgwStartup = { loaderComplete: false, startedAt: performance.now() };
+      // Entry must not depend on storage, artwork, fonts, or the animation bundle.
+      window.__zgwOpenShell = (reason) => {
+        if (window.__zgwStartup.loaderComplete) return;
+        window.__zgwStartup.loaderComplete = true;
+        window.__zgwStartup.completedAt = performance.now();
+        window.__zgwStartup.reason = reason;
+        clearTimeout(window.__zgwStartup.watchdog);
+        document.documentElement.classList.remove("zgw-starting");
+        const loader = document.querySelector("[data-zgw-loader]");
+        if (loader) loader.hidden = true;
+        window.dispatchEvent(new CustomEvent("zgw:loader-done"));
+      };
+      window.__zgwStartup.watchdog = setTimeout(() => window.__zgwOpenShell("watchdog"), 1000);
+    </script><link rel="stylesheet" href="/_astro/BaseLayout.CTdZtQad.css"><link rel="stylesheet" href="/_astro/WikiLayout.CeyrpGno.css"></head><body class="inner-page" data-astro-cid-z4jru4n3><div class="zgw-loader" data-zgw-loader aria-hidden="true" data-astro-cid-z4jru4n3><div class="zgw-loader-logo" data-zgw-loader-logo data-astro-cid-z4jru4n3><div class="loader-emblem" aria-hidden="true" data-astro-cid-2dbd57ck><img src="/assets/logo/zgw-loader-ring.png" alt="" decoding="async" data-astro-cid-2dbd57ck></div></div></div><div class="content-lock inner-page-content" data-site-content aria-hidden="false" data-astro-cid-z4jru4n3><header class="site-header" data-site-header data-astro-cid-z4jru4n3><div class="shell site-header-inner" data-astro-cid-z4jru4n3><a class="site-header-logo" href="/" aria-label="Zelda Gone Wild home" title="Zelda Gone Wild home" data-astro-cid-z4jru4n3><img src="/assets/logo/zgw-logo-master.png" alt="" data-astro-cid-z4jru4n3></a><nav class="site-nav" aria-label="Main navigation" data-astro-cid-z4jru4n3><a class="header-tab" href="/" data-astro-cid-z4jru4n3>Home</a><a class="header-tab" href="/map/" data-astro-cid-z4jru4n3>Map</a><a class="header-tab" href="/gallery/" data-astro-cid-z4jru4n3>Gallery</a><a class="header-tab is-current" href="/wiki/" aria-current="page" data-astro-cid-z4jru4n3>Wiki</a></nav></div></header><main class="wiki-page shell pb-20 pt-10 md:pt-14"><section data-page-heading-section><div data-scroll-art><div class="page-heading wiki-heading" data-page-heading-parallax><div data-wiki-spoiler-prompt><h1 class="section-title mt-3">Armor Catalog</h1></div><div data-wiki-spoiler-host data-wiki-spoiler-page="true"><template data-wiki-spoiler-template><p class="text-sm uppercase tracking-[0.24em] text-ember">Armor</p><h1 id="wiki-title" class="section-title mt-3">Armor Catalog</h1><p class="section-copy mt-5">Base game armor and standalone sets in ZGW.</p></template><div data-wiki-spoiler-mount></div></div></div></div></section><div class="wiki-layout-grid"><aside class="wiki-catalog" data-wiki-catalog data-scroll-section><details class="wiki-catalog-details" data-wiki-catalog-details><summary>Wiki Catalog</summary><div class="wiki-catalog-body"><section class="wiki-search wiki-search-compact" data-wiki-search><label class="wiki-search-label" for="wiki-search-input">Search the wiki</label><div class="wiki-search-row"><input id="wiki-search-input" type="search" autocomplete="off" placeholder="Search title, category, guide text..." aria-controls="wiki-search-results" aria-expanded="false" data-wiki-search-input><button class="wiki-search-clear" type="button" data-wiki-search-clear aria-label="Clear" title="Clear"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button><div id="wiki-search-results" class="wiki-search-results" data-wiki-search-results hidden></div></div><template data-wiki-search-retry-template><button class="wiki-search-retry" type="button" data-wiki-search-retry aria-label="Retry search" title="Retry search"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-cw" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path></svg></button></template><script type="application/json" data-wiki-search-labels>{"title":"Wiki","headingEyebrow":"Documentation","catalogSummary":"Wiki Catalog","catalogAriaLabel":"Wiki catalog","homeLabel":"Wiki Home","searchLabel":"Search the wiki","searchPlaceholder":"Search title, category, guide text...","searchClearLabel":"Clear","searchEmptyText":"No wiki entries matched that search.","searchLoadingText":"Loading search...","searchErrorText":"The search index could not load.","searchRetryLabel":"Retry search","baseGameArmor":"Base Game Armor","standaloneArmor":"Standalone Armor","headings":{"copyLabel":"Copy link to {heading}","copiedText":"Heading link copied.","fallbackTitle":"Heading Link","fallbackDescription":"Select and copy this link.","linkLabel":"Link","closeLabel":"Close"}}</script></section><script type="module" src="/_astro/WikiSearch.astro_astro_type_script_index_0_lang.B18InpSl.js"></script><nav class="wiki-catalog-nav" aria-label="Wiki catalog" tabindex="0"><a class="wiki-catalog-home" href="/wiki/" data-wiki-home-link>Wiki Home</a><div class="wiki-catalog-group"><p class="wiki-catalog-category">Getting Started</p><div class="wiki-catalog-links"><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/getting-started/requirements/" data-wiki-catalog-link data-wiki-active="false">Requirements</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/getting-started/install-guide/" data-wiki-catalog-link data-wiki-active="false">Install Guide</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/getting-started/first-launch/" data-wiki-catalog-link data-wiki-active="false">First Launch</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/getting-started/updates-and-removal/" data-wiki-catalog-link data-wiki-active="false">Updates and Removal</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/getting-started/troubleshooting/" data-wiki-catalog-link data-wiki-active="false">Troubleshooting</a></div></div></div><div class="wiki-catalog-group"><p class="wiki-catalog-category">Gameplay</p><div class="wiki-catalog-links"><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/gameplay/feature-overview/" data-wiki-catalog-link data-wiki-active="false">Feature Overview</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/gameplay/pose-wheel/" data-wiki-catalog-link data-wiki-active="false">Pose Wheel</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/gameplay/photography/" data-wiki-catalog-link data-wiki-active="false">Photography</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/gameplay/advanced-customization/" data-wiki-catalog-link data-wiki-active="false">Appearance</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/gameplay/custom-chests/" data-wiki-catalog-link data-wiki-active="false">Custom Chests</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/gameplay/story-overview/" data-wiki-catalog-link data-wiki-active="false">Story Overview</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/gameplay/food/" data-wiki-catalog-link data-wiki-active="false">Food</a></div></div></div><div class="wiki-catalog-group"><p class="wiki-catalog-category">Support</p><div class="wiki-catalog-links"><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/support/game-does-not-start/" data-wiki-catalog-link data-wiki-active="false">The Game Does Not Start</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/support/crashes-and-performance/" data-wiki-catalog-link data-wiki-active="false">Crashes and Performance</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/support/appearance-and-inventory/" data-wiki-catalog-link data-wiki-active="false">Appearance and Inventory</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/support/get-help/" data-wiki-catalog-link data-wiki-active="false">Bug Reports</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/support/chest-map/" data-wiki-catalog-link data-wiki-active="false">Chest Locations</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/support/emulator-tests/" data-wiki-catalog-link data-wiki-active="false">Emulator Checks</a></div></div></div><div data-wiki-spoiler-host><template data-wiki-spoiler-template><div class="wiki-catalog-group"><p class="wiki-catalog-category">Armor</p><div class="wiki-catalog-links"><div class="wiki-catalog-entry is-current"><a class="wiki-catalog-link is-current" href="/wiki/armor/catalog/" aria-current="page" data-wiki-catalog-link data-wiki-active="true">Armor Catalog</a><div class="wiki-nested-toc" data-wiki-nested-toc><a class="wiki-toc-link" href="#base-game-armor" data-wiki-toc-link>Base Game Armor</a><a class="wiki-toc-link" href="#standalone-armor" data-wiki-toc-link>Standalone Armor</a><a class="wiki-toc-link" href="#item-properties" data-wiki-toc-link>Item Properties</a><a class="wiki-toc-link" href="#locations" data-wiki-toc-link>Locations</a></div></div></div></div><div class="wiki-catalog-group"><p class="wiki-catalog-category">Base Game Armor</p><div class="wiki-catalog-links"><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/ancient-scholar/" data-wiki-catalog-link data-wiki-active="false">Ancient Scholar&#39;s Aspect</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/old-wear/" data-wiki-catalog-link data-wiki-active="false">Archaic Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/awakening/" data-wiki-catalog-link data-wiki-active="false">Awakening Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/power/" data-wiki-catalog-link data-wiki-active="false">Barbarian Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/chemical-electric/" data-wiki-catalog-link data-wiki-active="false">Charged Priestess Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/climb/" data-wiki-catalog-link data-wiki-active="false">Climbing Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/dark/" data-wiki-catalog-link data-wiki-active="false">Dark Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/under-ground/" data-wiki-catalog-link data-wiki-active="false">Depths Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/gerudo/" data-wiki-catalog-link data-wiki-active="false">Desert Vai Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/chemical-fire/" data-wiki-catalog-link data-wiki-active="false">Ember Priestess Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/phantom-ganon/" data-wiki-catalog-link data-wiki-active="false">Evil Spirit Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/kishin/" data-wiki-catalog-link data-wiki-active="false">Fierce Deity Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/goron/" data-wiki-catalog-link data-wiki-active="false">Flamebreaker Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/not-slippy/" data-wiki-catalog-link data-wiki-active="false">Froggy Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/chemical-ice/" data-wiki-catalog-link data-wiki-active="false">Frostbite Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/diving/" data-wiki-catalog-link data-wiki-active="false">Glide Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/zelda1/" data-wiki-catalog-link data-wiki-active="false">Heroine Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/hylia/" data-wiki-catalog-link data-wiki-active="false">Hylian Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/ocarina-of-time/" data-wiki-catalog-link data-wiki-active="false">Kokiri Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/light-emission/" data-wiki-catalog-link data-wiki-active="false">Miner&#39;s Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/magic-armor/" data-wiki-catalog-link data-wiki-active="false">Mystic Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/phantom/" data-wiki-catalog-link data-wiki-active="false">Phantom Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/radiant/" data-wiki-catalog-link data-wiki-active="false">Radiant Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/royal-guard/" data-wiki-catalog-link data-wiki-active="false">Royal Guard Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/sheik-purah/" data-wiki-catalog-link data-wiki-active="false">Sheikah Mask</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/sheikah/" data-wiki-catalog-link data-wiki-active="false">Sheikah Noble Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/skyward-sword/" data-wiki-catalog-link data-wiki-active="false">Sky Princess Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/rito/" data-wiki-catalog-link data-wiki-active="false">Snowquill Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/hylia-armor/" data-wiki-catalog-link data-wiki-active="false">Soldier&#39;s Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/tingle/" data-wiki-catalog-link data-wiki-active="false">Tingle Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/twilight-princess/" data-wiki-catalog-link data-wiki-active="false">Twilight Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/korok/" data-wiki-catalog-link data-wiki-active="false">Wild Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/wind-waker/" data-wiki-catalog-link data-wiki-active="false">Wind Pirate Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/yiga/" data-wiki-catalog-link data-wiki-active="false">Yiga Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/zonanium/" data-wiki-catalog-link data-wiki-active="false">Zonaite Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/zora/" data-wiki-catalog-link data-wiki-active="false">Zora Set</a></div></div></div><div class="wiki-catalog-group"><p class="wiki-catalog-category">Standalone Armor</p><div class="wiki-catalog-links"><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/amber-jewels/" data-wiki-catalog-link data-wiki-active="false">Amber Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/octorok/" data-wiki-catalog-link data-wiki-active="false">Amorous Octorok</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/archaic-warm/" data-wiki-catalog-link data-wiki-active="false">Archaic Warm Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/towel/" data-wiki-catalog-link data-wiki-active="false">Bath Towel Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/pyra/" data-wiki-catalog-link data-wiki-active="false">Blade Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/minecraft-zelda/" data-wiki-catalog-link data-wiki-active="false">Block Crafted Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/bokoblin/" data-wiki-catalog-link data-wiki-active="false">Bokoblin Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/cat-girl/" data-wiki-catalog-link data-wiki-active="false">Catgirl Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/cece/" data-wiki-catalog-link data-wiki-active="false">Cece Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/original-goddess-dress/" data-wiki-catalog-link data-wiki-active="false">Ceremonial Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/slime-girl/" data-wiki-catalog-link data-wiki-active="false">Chuchu Queen&#39;s Heart</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/cowboy/" data-wiki-catalog-link data-wiki-active="false">Cowgirl Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/diamond-jewels/" data-wiki-catalog-link data-wiki-active="false">Diamond Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/sexy-gown/" data-wiki-catalog-link data-wiki-active="false">Elegant Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/oktoberfest/" data-wiki-catalog-link data-wiki-active="false">Festival Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/cat-suit/" data-wiki-catalog-link data-wiki-active="false">Fluffy Cat Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/riju/" data-wiki-catalog-link data-wiki-active="false">Gerudo Royal Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/bee-girl/" data-wiki-catalog-link data-wiki-active="false">Honey Bee Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/hornet/" data-wiki-catalog-link data-wiki-active="false">Hornet Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/horriblin/" data-wiki-catalog-link data-wiki-active="false">Horriblin Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/violynne/" data-wiki-catalog-link data-wiki-active="false">Hylian Bard Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/korok-equip/" data-wiki-catalog-link data-wiki-active="false">Korok Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/kunoichi/" data-wiki-catalog-link data-wiki-active="false">Kunoichi Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/light-dragon/" data-wiki-catalog-link data-wiki-active="false">Light Priestess Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/lizalfos/" data-wiki-catalog-link data-wiki-active="false">Lizalfos Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/island-lobster/" data-wiki-catalog-link data-wiki-active="false">Lobster Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/lynel-costume/" data-wiki-catalog-link data-wiki-active="false">Lynel Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/majora/" data-wiki-catalog-link data-wiki-active="false">Majora&#39;s Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/tunic-of-memories/" data-wiki-catalog-link data-wiki-active="false">Memories Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/cow-girl/" data-wiki-catalog-link data-wiki-active="false">Milk Maid Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/moblin/" data-wiki-catalog-link data-wiki-active="false">Moblin Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/mermaid/" data-wiki-catalog-link data-wiki-active="false">Ocean Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/opal-jewels/" data-wiki-catalog-link data-wiki-active="false">Opal Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/peach-bikini/" data-wiki-catalog-link data-wiki-active="false">Peachy Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/doggy/" data-wiki-catalog-link data-wiki-active="false">Pet Play Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/princess-daphne/" data-wiki-catalog-link data-wiki-active="false">Petite Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/nude/" data-wiki-catalog-link data-wiki-active="false">Princess&#39; New Clothes Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/ravio-bunny/" data-wiki-catalog-link data-wiki-active="false">Ravio&#39;s Bunny Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/mystic-bunny/" data-wiki-catalog-link data-wiki-active="false">Reverse Blupee Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/red-ribbon/" data-wiki-catalog-link data-wiki-active="false">Royal Gift Wrap</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/royal-riding/" data-wiki-catalog-link data-wiki-active="false">Royal Riding Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/royal-winter/" data-wiki-catalog-link data-wiki-active="false">Royal Snow Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/zelda-travel/" data-wiki-catalog-link data-wiki-active="false">Royal Travel Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/rubber/" data-wiki-catalog-link data-wiki-active="false">Rubber Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/hawaii-flowers/" data-wiki-catalog-link data-wiki-active="false">Ruby Flower Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/ruby-jewels/" data-wiki-catalog-link data-wiki-active="false">Ruby Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/desert-sand/" data-wiki-catalog-link data-wiki-active="false">Sand Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/sapphire-jewels/" data-wiki-catalog-link data-wiki-active="false">Sapphire Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/jogging/" data-wiki-catalog-link data-wiki-active="false">Sporty Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/rosalina-bikini/" data-wiki-catalog-link data-wiki-active="false">Star Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/loru-bikini/" data-wiki-catalog-link data-wiki-active="false">Stylish Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/lace-underwear/" data-wiki-catalog-link data-wiki-active="false">Sultry Bridal Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/satin-nightie/" data-wiki-catalog-link data-wiki-active="false">Sultry Sleep Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/succubus/" data-wiki-catalog-link data-wiki-active="false">Sultry Spirit Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/sun-dress/" data-wiki-catalog-link data-wiki-active="false">Sun Sweetheart Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/topaz-jewels/" data-wiki-catalog-link data-wiki-active="false">Topaz Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/midna/" data-wiki-catalog-link data-wiki-active="false">Twili Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/vah-medoh/" data-wiki-catalog-link data-wiki-active="false">Vah Medoh Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/vah-naboris/" data-wiki-catalog-link data-wiki-active="false">Vah Naboris Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/vah-rudania/" data-wiki-catalog-link data-wiki-active="false">Vah Rudania Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/vah-ruta/" data-wiki-catalog-link data-wiki-active="false">Vah Ruta Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/well-worn/" data-wiki-catalog-link data-wiki-active="false">Well-Worn Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/n64-zelda/" data-wiki-catalog-link data-wiki-active="false">Z69 Gemstone</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/zant/" data-wiki-catalog-link data-wiki-active="false">Zant&#39;s Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/bunny-bondage/" data-wiki-catalog-link data-wiki-active="false">Zonai Binding Set</a></div><div class="wiki-catalog-entry"><a class="wiki-catalog-link" href="/wiki/armor/zora-swimsuit/" data-wiki-catalog-link data-wiki-active="false">Zora Royal Set</a></div></div></div></template><div data-wiki-spoiler-mount></div></div></nav></div></details></aside><article class="wiki-main-content min-w-0 wiki-doc-frame" data-scroll-section><section class="wiki-spoiler-controls" data-wiki-spoiler-controls data-astro-cid-sjqvq4dh><div data-wiki-spoiler-prompt data-astro-cid-sjqvq4dh><h2 data-astro-cid-sjqvq4dh>Armor Catalog</h2><p data-astro-cid-sjqvq4dh>The armor catalog contains spoilers for outfits and item rewards.</p><noscript><p data-astro-cid-sjqvq4dh>JavaScript is necessary to show the armor catalog.</p></noscript></div><button class="text-tab" type="button" data-wiki-spoiler-show disabled data-astro-cid-sjqvq4dh>Show Armor Catalog</button><button class="text-tab" type="button" data-wiki-spoiler-hide hidden data-astro-cid-sjqvq4dh>Close Armor Catalog</button></section><div data-wiki-spoiler-host><template data-wiki-spoiler-template><div class="wiki-content armor-content"><h2 id="base-game-armor">Base Game Armor</h2>
+<table>
+<thead>
+<tr>
+<th>Set</th>
+<th>Items</th>
+<th>Item Effects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/wiki/armor/ancient-scholar/">Ancient Scholar’s Aspect</a></td>
+<td>1</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/old-wear/">Archaic Set</a></td>
+<td>2</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/awakening/">Awakening Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/power/">Barbarian Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/chemical-electric/">Charged Priestess Set</a></td>
+<td>3</td>
+<td>Stormy Weather Attack</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/climb/">Climbing Set</a></td>
+<td>3</td>
+<td>Climb Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/dark/">Dark Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/under-ground/">Depths Set</a></td>
+<td>3</td>
+<td>Gloom Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/gerudo/">Desert Vai Set</a></td>
+<td>3</td>
+<td>Heat Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/chemical-fire/">Ember Priestess Set</a></td>
+<td>3</td>
+<td>Hot Weather Attack</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/phantom-ganon/">Evil Spirit Set</a></td>
+<td>3</td>
+<td>Stealth Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/kishin/">Fierce Deity Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/goron/">Flamebreaker Set</a></td>
+<td>3</td>
+<td>Flame Guard</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/not-slippy/">Froggy Set</a></td>
+<td>3</td>
+<td>TOTK Information</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/chemical-ice/">Frostbite Set</a></td>
+<td>3</td>
+<td>Cold Weather Attack</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/diving/">Glide Set</a></td>
+<td>3</td>
+<td>Skydive Mobility Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/zelda1/">Heroine Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/hylia/">Hylian Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/ocarina-of-time/">Kokiri Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/light-emission/">Miner’s Set</a></td>
+<td>3</td>
+<td>Glow</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/magic-armor/">Mystic Set</a></td>
+<td>3</td>
+<td>Rupee Padding</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/phantom/">Phantom Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/radiant/">Radiant Set</a></td>
+<td>3</td>
+<td>TOTK Information</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/royal-guard/">Royal Guard Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/sheik-purah/">Sheikah Mask</a></td>
+<td>1</td>
+<td>Stealth Up, Shock Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/sheikah/">Sheikah Noble Set</a></td>
+<td>3</td>
+<td>Stealth Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/skyward-sword/">Sky Princess Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/rito/">Snowquill Set</a></td>
+<td>3</td>
+<td>Cold Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/hylia-armor/">Soldier’s Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/tingle/">Tingle Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/twilight-princess/">Twilight Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/korok/">Wild Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/wind-waker/">Wind Pirate Set</a></td>
+<td>3</td>
+<td>No item effects</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/yiga/">Yiga Set</a></td>
+<td>3</td>
+<td>TOTK Information</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/zonanium/">Zonaite Set</a></td>
+<td>3</td>
+<td>TOTK Information</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/zora/">Zora Set</a></td>
+<td>3</td>
+<td>Swim Speed Up, Swim Spin Attack, Waterfall Climb</td>
+</tr>
+</tbody>
+</table>
+<h2 id="standalone-armor">Standalone Armor</h2>
+<table>
+<thead>
+<tr>
+<th>Set</th>
+<th>Items</th>
+<th>Item Effects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/wiki/armor/amber-jewels/">Amber Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/octorok/">Amorous Octorok</a></td>
+<td>1</td>
+<td>Swim Speed Up, Swim Spin Attack</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/archaic-warm/">Archaic Warm Set</a></td>
+<td>3</td>
+<td>Cold Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/towel/">Bath Towel Set</a></td>
+<td>2</td>
+<td>Swim Speed Up, Heat Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/pyra/">Blade Set</a></td>
+<td>3</td>
+<td>Hot Weather Attack, Heat Resistance, Flame Guard</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/minecraft-zelda/">Block Crafted Set</a></td>
+<td>3</td>
+<td>Skydive Mobility Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/bokoblin/">Bokoblin Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/cat-girl/">Catgirl Set</a></td>
+<td>3</td>
+<td>Attack Up, Climb Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/cece/">Cece Set</a></td>
+<td>3</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/original-goddess-dress/">Ceremonial Set</a></td>
+<td>3</td>
+<td>Energy Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/slime-girl/">Chuchu Queen’s Heart</a></td>
+<td>1</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/cowboy/">Cowgirl Set</a></td>
+<td>3</td>
+<td>Attack Up, Heat Resistance, Hot Weather Attack</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/diamond-jewels/">Diamond Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/sexy-gown/">Elegant Set</a></td>
+<td>3</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/oktoberfest/">Festival Set</a></td>
+<td>3</td>
+<td>Stealth Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/cat-suit/">Fluffy Cat Set</a></td>
+<td>3</td>
+<td>Climb Speed Up, Stealth Up, Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/riju/">Gerudo Royal Set</a></td>
+<td>4</td>
+<td>Stormy Weather Attack, Lightning Proof</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/bee-girl/">Honey Bee Set</a></td>
+<td>3</td>
+<td>Skydive Mobility Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/hornet/">Hornet Set</a></td>
+<td>3</td>
+<td>Skydive Mobility Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/horriblin/">Horriblin Set</a></td>
+<td>3</td>
+<td>Climb Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/violynne/">Hylian Bard Set</a></td>
+<td>3</td>
+<td>Rupee Padding</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/korok-equip/">Korok Set</a></td>
+<td>3</td>
+<td>Heat Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/kunoichi/">Kunoichi Set</a></td>
+<td>3</td>
+<td>Stealth Up, Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/light-dragon/">Light Priestess Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/lizalfos/">Lizalfos Set</a></td>
+<td>2</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/island-lobster/">Lobster Set</a></td>
+<td>4</td>
+<td>Heat Resistance, Sand Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/lynel-costume/">Lynel Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/majora/">Majora’s Set</a></td>
+<td>3</td>
+<td>Stealth Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/tunic-of-memories/">Memories Set</a></td>
+<td>3</td>
+<td>Gloom Resistance, Sword Beam</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/cow-girl/">Milk Maid Set</a></td>
+<td>3</td>
+<td>Cold Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/moblin/">Moblin Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/mermaid/">Ocean Set</a></td>
+<td>3</td>
+<td>Swim Speed Up, Swim Spin Attack, Waterfall Climb</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/opal-jewels/">Opal Set</a></td>
+<td>3</td>
+<td>Swim Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/peach-bikini/">Peachy Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/doggy/">Pet Play Set</a></td>
+<td>3</td>
+<td>Attack Up, Climb Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/princess-daphne/">Petite Set</a></td>
+<td>3</td>
+<td>Skydive Mobility Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/nude/">Princess’ New Clothes Set</a></td>
+<td>2</td>
+<td>Attack Up, Swim Speed Up, Climb Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/ravio-bunny/">Ravio’s Bunny Set</a></td>
+<td>4</td>
+<td>Climb Speed Up, Stealth Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/mystic-bunny/">Reverse Blupee Set</a></td>
+<td>3</td>
+<td>Rupee Padding</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/red-ribbon/">Royal Gift Wrap</a></td>
+<td>1</td>
+<td>Attack Up, Heat Resistance, Swim Speed Up, Waterfall Climb, Cold Resistance, Climb Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/royal-riding/">Royal Riding Set</a></td>
+<td>3</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/royal-winter/">Royal Snow Set</a></td>
+<td>3</td>
+<td>Cold Resistance, Cold Weather Attack, Snow Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/zelda-travel/">Royal Travel Set</a></td>
+<td>3</td>
+<td>Sword Beam</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/rubber/">Rubber Set</a></td>
+<td>4</td>
+<td>Shock Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/hawaii-flowers/">Ruby Flower Set</a></td>
+<td>3</td>
+<td>Cold Resistance, Sand Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/ruby-jewels/">Ruby Set</a></td>
+<td>3</td>
+<td>Cold Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/desert-sand/">Sand Set</a></td>
+<td>3</td>
+<td>Heat Resistance, Swim Speed Up, Sand Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/sapphire-jewels/">Sapphire Set</a></td>
+<td>3</td>
+<td>Heat Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/jogging/">Sporty Set</a></td>
+<td>4</td>
+<td>Climb Speed Up, Sand Speed Up, Snow Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/rosalina-bikini/">Star Set</a></td>
+<td>3</td>
+<td>Swim Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/loru-bikini/">Stylish Set</a></td>
+<td>3</td>
+<td>Energy Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/lace-underwear/">Sultry Bridal Set</a></td>
+<td>2</td>
+<td>Stealth Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/satin-nightie/">Sultry Sleep Set</a></td>
+<td>3</td>
+<td>Stealth Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/succubus/">Sultry Spirit Set</a></td>
+<td>3</td>
+<td>Stealth Up, Attack Up, Rupee Padding</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/sun-dress/">Sun Sweetheart Set</a></td>
+<td>3</td>
+<td>Heat Resistance, Gloom Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/topaz-jewels/">Topaz Set</a></td>
+<td>3</td>
+<td>Shock Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/midna/">Twili Set</a></td>
+<td>3</td>
+<td>Gloom Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/vah-medoh/">Vah Medoh Set</a></td>
+<td>3</td>
+<td>Cold Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/vah-naboris/">Vah Naboris Set</a></td>
+<td>3</td>
+<td>Shock Resistance, Heat Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/vah-rudania/">Vah Rudania Set</a></td>
+<td>3</td>
+<td>Flame Guard</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/vah-ruta/">Vah Ruta Set</a></td>
+<td>3</td>
+<td>Swim Speed Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/well-worn/">Well-Worn Set</a></td>
+<td>3</td>
+<td>Stealth Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/n64-zelda/">Z69 Gemstone</a></td>
+<td>1</td>
+<td>Attack Up</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/zant/">Zant’s Set</a></td>
+<td>3</td>
+<td>Unfreezable, Cold Resistance</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/bunny-bondage/">Zonai Binding Set</a></td>
+<td>3</td>
+<td>Rupee Padding</td>
+</tr>
+<tr>
+<td><a href="/wiki/armor/zora-swimsuit/">Zora Royal Set</a></td>
+<td>3</td>
+<td>Swim Speed Up, Swim Spin Attack, Sand Speed Up</td>
+</tr>
+</tbody>
+</table>
+<h2 id="item-properties">Item Properties</h2>
+<p>The item names and properties in this catalog are for ZGW.
+TOTK armor guides do not give all ZGW properties.</p>
+<p>Swim Spin Attack is an item ability, not a menu label.
+Waterfall Climb is an item ability, not a menu label.
+Sword Beam is an item ability, not a menu label.</p>
+<p>A buy value does not give a shop location.
+The shop display gives the applicable price.
+The material numbers are for one piece at one upgrade level.</p>
+<h2 id="locations">Locations</h2>
+<p>For ZGW armor, the set pages give chest locations, shop names, or links to the <a href="/map/">chest map</a>.
+For applicable TOTK armor, use the Zelda Dungeon link in the set page.
+The map gives the locations and rewards.
+The <a href="/wiki/support/chest-map/">map guide</a> gives the map controls.</p>
+</div></template><div data-wiki-spoiler-mount></div></div></article></div><div data-wiki-heading-tools data-copy-label="Copy link to {heading}" data-copied-text="Heading link copied."><template data-wiki-heading-icon><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></template><p class="wiki-heading-status" role="status" aria-live="polite" data-wiki-heading-status></p><dialog class="wiki-link-dialog" aria-labelledby="wiki-link-title" aria-describedby="wiki-link-description" data-wiki-link-dialog><div class="wiki-link-dialog-header"><h2 id="wiki-link-title">Heading Link</h2><button type="button" data-wiki-link-close aria-label="Close" title="Close"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div><p id="wiki-link-description">Select and copy this link.</p><label for="wiki-link-value">Link</label><input id="wiki-link-value" type="url" readonly data-wiki-link-value></dialog></div></main><footer class="site-footer" data-site-footer data-astro-cid-z4jru4n3><div class="shell site-footer-inner" data-astro-cid-z4jru4n3><p class="site-footer-legal" data-astro-cid-z4jru4n3>The Legend of Zelda and Nintendo properties belong to Nintendo.</p></div></footer></div><script>
+      requestAnimationFrame(() => requestAnimationFrame(() => window.__zgwOpenShell("shell-painted")));
+    </script><script type="module" src="/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BJ78H3Gi.js"></script></body></html><script type="module" src="/_astro/WikiLayout.astro_astro_type_script_index_0_lang.FYpsXJiS.js"></script>

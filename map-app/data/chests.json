@@ -1,0 +1,2869 @@
+{
+  "schemaVersion": 1,
+  "actorType": "TBox_ZGW_Zonau",
+  "count": 159,
+  "chests": [
+    {
+      "id": "000e5b2ba5123e00",
+      "hash": "0x000E5B2BA5123E00",
+      "layer": "surface",
+      "mapFile": "MainField/A-1_Static.bcett.byml.zs",
+      "mapUnit": "A-1",
+      "position": {
+        "x": -4301.353,
+        "y": 475.2279,
+        "z": -3472.3713
+      },
+      "reward": {
+        "actor": "Armor_HotSprings_Head",
+        "name": "Bath Head Towel",
+        "caption": "Small, fluffy towel that is perfect for drying off after a nice trip to the hot springs.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0000ab019a8b63f0",
+      "hash": "0x0000AB019A8B63F0",
+      "layer": "surface",
+      "mapFile": "MainField/A-2_Static.bcett.byml.zs",
+      "mapUnit": "A-2",
+      "position": {
+        "x": -4091.3118,
+        "y": 138.99489,
+        "z": -2692.2705
+      },
+      "reward": {
+        "actor": "Armor_HotSprings_Upper",
+        "name": "Bath Body Towel",
+        "caption": "Soft and fluffy towel that is perfect for drying off after a nice trip to the hot springs.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000be415e44fdf28",
+      "hash": "0x000BE415E44FDF28",
+      "layer": "surface",
+      "mapFile": "MainField/A-8_Static.bcett.byml.zs",
+      "mapUnit": "A-8",
+      "position": {
+        "x": -4423.5986,
+        "y": 132.49176,
+        "z": 3445.5383
+      },
+      "reward": {
+        "actor": "Armor_CatSuit_Lower",
+        "name": "Fluffy Cat Slippers",
+        "caption": "Slippers that give you catlike agility and reflexes. Also cute and fluffy! Wear the full set for best results.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000be415e44fdf50",
+      "hash": "0x000BE415E44FDF50",
+      "layer": "surface",
+      "mapFile": "MainField/A-8_Static.bcett.byml.zs",
+      "mapUnit": "A-8",
+      "position": {
+        "x": -4388.3135,
+        "y": 134.9016,
+        "z": 3345.269
+      },
+      "reward": {
+        "actor": "Armor_CatSuit_Upper",
+        "name": "Fluffy Cat Mittens",
+        "caption": "Mittens that give you catlike agility and reflexes. Also cute and fluffy! Wear the full set for best results.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000be415e44fdf80",
+      "hash": "0x000BE415E44FDF80",
+      "layer": "surface",
+      "mapFile": "MainField/A-8_Static.bcett.byml.zs",
+      "mapUnit": "A-8",
+      "position": {
+        "x": -4171.1895,
+        "y": 181.59196,
+        "z": 3628.0955
+      },
+      "reward": {
+        "actor": "Armor_CatSuit_Head",
+        "name": "Fluffy Cat Cowl",
+        "caption": "Cowl that gives you catlike agility and reflexes. Also cute and fluffy! Wear the full set for best results.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00032a7e7a5fa250",
+      "hash": "0x00032A7E7A5FA250",
+      "layer": "surface",
+      "mapFile": "MainField/B-2_Static.bcett.byml.zs",
+      "mapUnit": "B-2",
+      "position": {
+        "x": -3792.575,
+        "y": 260.45685,
+        "z": -2334.457
+      },
+      "reward": {
+        "actor": "Armor_Hornet_Upper",
+        "name": "Hornet Cloak",
+        "caption": "Cloak of the daughter of the Pale King of a faraway land. Legends of an agile, Skulltula-like warrior in her red cloak abound.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00032a7e7a5fa480",
+      "hash": "0x00032A7E7A5FA480",
+      "layer": "surface",
+      "mapFile": "MainField/B-2_Static.bcett.byml.zs",
+      "mapUnit": "B-2",
+      "position": {
+        "x": -3791.5115,
+        "y": 267.3957,
+        "z": -2323.268
+      },
+      "reward": {
+        "actor": "Armor_Hornet_Head",
+        "name": "Hornet Mask",
+        "caption": "Mask of the daughter of the Pale King of a faraway land. Legends of an agile, Skulltula-like warrior in her red cloak abound.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00032a7e7a5fa520",
+      "hash": "0x00032A7E7A5FA520",
+      "layer": "surface",
+      "mapFile": "MainField/B-2_Static.bcett.byml.zs",
+      "mapUnit": "B-2",
+      "position": {
+        "x": -3780.6746,
+        "y": 260.13727,
+        "z": -2317.8672
+      },
+      "reward": {
+        "actor": "Armor_Hornet_Lower",
+        "name": "Hornet Stilettos",
+        "caption": "Heels of the daughter of the Pale King of a faraway land. Legends of an agile, Skulltula-like warrior in her red cloak abound.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00032a7e7a5fa528",
+      "hash": "0x00032A7E7A5FA528",
+      "layer": "surface",
+      "mapFile": "MainField/B-2_Static.bcett.byml.zs",
+      "mapUnit": "B-2",
+      "position": {
+        "x": -3574.2769,
+        "y": 247.64629,
+        "z": -2254.322
+      },
+      "reward": {
+        "actor": "Armor_141_Upper",
+        "name": "Royal Snow Coat",
+        "caption": "Royal coat designed for hiking up snowy mountains. It\u0027s been stripped down to the bare essentials.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00032a7e7a5fa59e",
+      "hash": "0x00032A7E7A5FA59E",
+      "layer": "surface",
+      "mapFile": "MainField/B-2_Static.bcett.byml.zs",
+      "mapUnit": "B-2",
+      "position": {
+        "x": -3574.9868,
+        "y": 246.7748,
+        "z": -2242.3967
+      },
+      "reward": {
+        "actor": "Armor_141_Head",
+        "name": "Royal Snow Hat",
+        "caption": "Royal hat designed for hiking up snowy mountains. It\u0027s been stripped down to the bare essentials.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "002bd111607e5a40",
+      "hash": "0x002BD111607E5A40",
+      "layer": "surface",
+      "mapFile": "MainField/B-3_Static.bcett.byml.zs",
+      "mapUnit": "B-3",
+      "position": {
+        "x": -3626.431,
+        "y": 515.3441,
+        "z": -1800.5756
+      },
+      "reward": {
+        "actor": "Armor_182_Upper",
+        "name": "Vah Medoh Divine Chestplate",
+        "caption": "Chestplate worn by a warrior who protected the Rito in a time beyond memory. Said to deepen the bond with the Rito when worn by a Hylian.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "002bd111607e5e06",
+      "hash": "0x002BD111607E5E06",
+      "layer": "surface",
+      "mapFile": "MainField/B-3_Static.bcett.byml.zs",
+      "mapUnit": "B-3",
+      "position": {
+        "x": -3623.8513,
+        "y": 444.92566,
+        "z": -1820.6531
+      },
+      "reward": {
+        "actor": "Armor_182_Lower",
+        "name": "Vah Medoh Divine Greaves",
+        "caption": "Greaves worn by a warrior who protected the Rito in a time beyond memory. Said to deepen the bond with the Rito when worn by a Hylian.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000009588dc27cfe",
+      "hash": "0x000009588DC27CFE",
+      "layer": "surface",
+      "mapFile": "MainField/B-6_Static.bcett.byml.zs",
+      "mapUnit": "B-6",
+      "position": {
+        "x": -3575.4229,
+        "y": 455.26532,
+        "z": 1319.1572
+      },
+      "reward": {
+        "actor": "Armor_115B_Head",
+        "name": "Gerudo Royal Tiara",
+        "caption": "Tiara for Gerudo Royalty. Being allowed to wear it shows your status among them. Made in the same process as the Lightning Helm.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000009588dc27d04",
+      "hash": "0x000009588DC27D04",
+      "layer": "surface",
+      "mapFile": "MainField/B-6_Static.bcett.byml.zs",
+      "mapUnit": "B-6",
+      "position": {
+        "x": -3481.8647,
+        "y": 440.66443,
+        "z": 1358.5566
+      },
+      "reward": {
+        "actor": "Armor_Kunoichi_Lower",
+        "name": "Kunoichi Hakama",
+        "caption": "Clothing from an elite secret fighting force called Kunoichi. Based on clothing and the methods used, could they be similar to our native Sheikah?",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000009588dc27d1c",
+      "hash": "0x000009588DC27D1C",
+      "layer": "surface",
+      "mapFile": "MainField/B-6_Static.bcett.byml.zs",
+      "mapUnit": "B-6",
+      "position": {
+        "x": -3421.484,
+        "y": 440.11313,
+        "z": 1291.8556
+      },
+      "reward": {
+        "actor": "Armor_Kunoichi_Upper",
+        "name": "Kunoichi Shozoku",
+        "caption": "Clothing from an elite secret fighting force called Kunoichi. Based on clothing and the methods used, could they be similar to our native Sheikah?",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000009588dc27da8",
+      "hash": "0x000009588DC27DA8",
+      "layer": "surface",
+      "mapFile": "MainField/B-6_Static.bcett.byml.zs",
+      "mapUnit": "B-6",
+      "position": {
+        "x": -3476.1465,
+        "y": 440.78613,
+        "z": 1291.8003
+      },
+      "reward": {
+        "actor": "Armor_Kunoichi_Head",
+        "name": "Kunoichi Mask",
+        "caption": "Clothing from an elite secret fighting force called Kunoichi. Based on clothing and the methods used, could they be similar to our native Sheikah?",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "001a3903ddd7bbc8",
+      "hash": "0x001A3903DDD7BBC8",
+      "layer": "surface",
+      "mapFile": "MainField/B-7_Static.bcett.byml.zs",
+      "mapUnit": "B-7",
+      "position": {
+        "x": -3927.973,
+        "y": 141.4524,
+        "z": 2928.791
+      },
+      "reward": {
+        "actor": "Armor_LaceUnderwear_Lower",
+        "name": "Sultry Bridal Panties",
+        "caption": "Lace sleepwear so cute it would be a waste to sleep alone. Why not share a bed tonight so you get better \u0022sleep\u0022?",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "001a3903e995fcb6",
+      "hash": "0x001A3903E995FCB6",
+      "layer": "surface",
+      "mapFile": "MainField/B-7_Static.bcett.byml.zs",
+      "mapUnit": "B-7",
+      "position": {
+        "x": -3292.632,
+        "y": 128.50429,
+        "z": 2572.0754
+      },
+      "reward": {
+        "actor": "Armor_049_Upper",
+        "name": "Sand Shawl",
+        "caption": "Shawl designed for even easier traversal of the sandy environments. Made from sun- reflecting tech to keep you cool! Wear it without a shirt to wick the sweat too!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "001a3903e995fce2",
+      "hash": "0x001A3903E995FCE2",
+      "layer": "surface",
+      "mapFile": "MainField/B-7_Static.bcett.byml.zs",
+      "mapUnit": "B-7",
+      "position": {
+        "x": -3885.4292,
+        "y": 168.83794,
+        "z": 2965.3066
+      },
+      "reward": {
+        "actor": "Armor_115_Upper",
+        "name": "Gerudo Royal Carcanet",
+        "caption": "Jewelry for Gerudo Royalty. Being allowed to wear it shows your status among them. Made in the same process as the Lightning Helm.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "001a3903e995fdd0",
+      "hash": "0x001A3903E995FDD0",
+      "layer": "surface",
+      "mapFile": "MainField/B-7_Static.bcett.byml.zs",
+      "mapUnit": "B-7",
+      "position": {
+        "x": -3300.5444,
+        "y": 129.43945,
+        "z": 2538.6099
+      },
+      "reward": {
+        "actor": "Armor_049_Head",
+        "name": "Sand Goggles",
+        "caption": "Goggles designed for even easier traversal of the sandiest of environments. They are tinted to protect your eyes!",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "001a3903e99608d8",
+      "hash": "0x001A3903E99608D8",
+      "layer": "surface",
+      "mapFile": "MainField/B-7_Static.bcett.byml.zs",
+      "mapUnit": "B-7",
+      "position": {
+        "x": -3886.6929,
+        "y": 168.83693,
+        "z": 2964.0005
+      },
+      "reward": {
+        "actor": "Armor_115_Lower",
+        "name": "Gerudo Royal Sarong",
+        "caption": "Garb for Gerudo Royalty. Being allowed to wear it shows your status among them. Made in the same process as the Lightning Helm.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "001a3903e9a549d9",
+      "hash": "0x001A3903E9A549D9",
+      "layer": "surface",
+      "mapFile": "MainField/B-7_Static.bcett.byml.zs",
+      "mapUnit": "B-7",
+      "position": {
+        "x": -3927.1653,
+        "y": 141.00975,
+        "z": 2935.2334
+      },
+      "reward": {
+        "actor": "Armor_LaceUnderwear_Upper",
+        "name": "Sultry Bridal Bra",
+        "caption": "Lace sleepwear so cute it would be a waste to sleep alone. Why not share a bed tonight so you get better \u0022sleep\u0022?",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000aeb9506b18450",
+      "hash": "0x000AEB9506B18450",
+      "layer": "surface",
+      "mapFile": "MainField/C-7_Static.bcett.byml.zs",
+      "mapUnit": "C-7",
+      "position": {
+        "x": -2005.9889,
+        "y": 430.28485,
+        "z": 2595.9355
+      },
+      "reward": {
+        "actor": "Armor_184_Upper",
+        "name": "Vah Naboris Divine Armor",
+        "caption": "Armor worn by a warrior who protected the Gerudo in a time beyond memory. It\u0027s said to deepen the bond with the Gerudo when worn by a Hylian.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000aeb9506b1849c",
+      "hash": "0x000AEB9506B1849C",
+      "layer": "surface",
+      "mapFile": "MainField/C-7_Static.bcett.byml.zs",
+      "mapUnit": "C-7",
+      "position": {
+        "x": -2005.065,
+        "y": 426.05957,
+        "z": 2579.7305
+      },
+      "reward": {
+        "actor": "Armor_184_Lower",
+        "name": "Vah Naboris Divine Greaves",
+        "caption": "Greaves worn by a warrior who protected the Gerudo in a time beyond memory. They\u0027re said to deepen the bond with the Gerudo when worn by a Hylian.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0044e016288db4ea",
+      "hash": "0x0044E016288DB4EA",
+      "layer": "surface",
+      "mapFile": "MainField/Castle/Set_HyruleCastle_IslandGround_A_Static.bcett.byml.zs",
+      "mapUnit": "E-3",
+      "position": {
+        "x": -253.93883,
+        "y": 485.92416,
+        "z": -1078.5912
+      },
+      "reward": {
+        "actor": "Armor_1106_Head",
+        "name": "Royal Travel Bob",
+        "caption": "A neat bob favored by Hylian royalty on their travels. Wear it to fill yourself with a sense of adventure.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0044e016288db628",
+      "hash": "0x0044E016288DB628",
+      "layer": "surface",
+      "mapFile": "MainField/Castle/Set_HyruleCastle_IslandGround_A_Static.bcett.byml.zs",
+      "mapUnit": "E-3",
+      "position": {
+        "x": -330.79013,
+        "y": 406.44775,
+        "z": -1007.1092
+      },
+      "reward": {
+        "actor": "Armor_SatinNightie_Head",
+        "name": "Sultry Bedhead",
+        "caption": "Somehow it gives you a come-hither look. Looks like you \u0022slept\u0022 really well last night, heehee.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0044e016288db798",
+      "hash": "0x0044E016288DB798",
+      "layer": "surface",
+      "mapFile": "MainField/Castle/Set_HyruleCastle_IslandGround_A_Static.bcett.byml.zs",
+      "mapUnit": "E-4",
+      "position": {
+        "x": -385.47552,
+        "y": 419.9971,
+        "z": -997.2881
+      },
+      "reward": {
+        "actor": "Armor_SatinNightie_Upper",
+        "name": "Sultry Sleep Negligee",
+        "caption": "Silk sleepwear so cute it would be a waste to sleep alone. Why not share a bed tonight so you get better \u0022sleep\u0022?",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0044e016288db7e0",
+      "hash": "0x0044E016288DB7E0",
+      "layer": "surface",
+      "mapFile": "MainField/Castle/Set_HyruleCastle_IslandGround_A_Static.bcett.byml.zs",
+      "mapUnit": "E-4",
+      "position": {
+        "x": -342.32544,
+        "y": 418.2519,
+        "z": -992.5852
+      },
+      "reward": {
+        "actor": "Armor_SatinNightie_Lower",
+        "name": "Sultry Sleep Shorts",
+        "caption": "Silk sleepwear so cute it would be a waste to sleep alone. Why not share a bed tonight so you get better \u0022sleep\u0022?",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0044e016288db880",
+      "hash": "0x0044E016288DB880",
+      "layer": "surface",
+      "mapFile": "MainField/Castle/Set_HyruleCastle_IslandGround_A_Static.bcett.byml.zs",
+      "mapUnit": "E-3",
+      "position": {
+        "x": -253.93883,
+        "y": 486.01602,
+        "z": -1041.2756
+      },
+      "reward": {
+        "actor": "Armor_1106_Lower",
+        "name": "Royal Travel Boots",
+        "caption": "Traditional dress travel boots made for Hylian royalty. Wearing them fills you with a sense of adventure.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00090f0cf131da58",
+      "hash": "0x00090F0CF131DA58",
+      "layer": "surface",
+      "mapFile": "MainField/D-2_Static.bcett.byml.zs",
+      "mapUnit": "E-2",
+      "position": {
+        "x": -955.17737,
+        "y": 28.49764,
+        "z": -2819.9172
+      },
+      "reward": {
+        "actor": "Armor_PrincessDaphne_Lower",
+        "name": "Petite Pumps",
+        "caption": "Probably found in the hoard of treasure from a great Dragon\u0027s Lair. They\u0027re styled after the fashion of princesses from far away.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00090f0cf131da60",
+      "hash": "0x00090F0CF131DA60",
+      "layer": "surface",
+      "mapFile": "MainField/D-2_Static.bcett.byml.zs",
+      "mapUnit": "D-2",
+      "position": {
+        "x": -1049.6387,
+        "y": 28.549946,
+        "z": -2720.933
+      },
+      "reward": {
+        "actor": "Armor_PrincessDaphne_Head",
+        "name": "Petite Crown",
+        "caption": "Probably found in the hoard of treasure from a great Dragon\u0027s Lair. It\u0027s styled after the fashion of princesses from far away.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00090f0cf131dbe8",
+      "hash": "0x00090F0CF131DBE8",
+      "layer": "surface",
+      "mapFile": "MainField/D-2_Static.bcett.byml.zs",
+      "mapUnit": "D-2",
+      "position": {
+        "x": -1005.8072,
+        "y": 136.67822,
+        "z": -2668.969
+      },
+      "reward": {
+        "actor": "Armor_PrincessDaphne_Upper",
+        "name": "Petite Shawl",
+        "caption": "Probably found in the hoard of treasure from a great Dragon\u0027s Lair. It\u0027s styled after the fashion of princesses from far away.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00090f0cf131dc60",
+      "hash": "0x00090F0CF131DC60",
+      "layer": "surface",
+      "mapFile": "MainField/D-2_Static.bcett.byml.zs",
+      "mapUnit": "D-2",
+      "position": {
+        "x": -1635.2882,
+        "y": 344.85837,
+        "z": -2606.2373
+      },
+      "reward": {
+        "actor": "Armor_Violynne_Upper",
+        "name": "Hylian Bard Tunic",
+        "caption": "Enchanted tunic designed to capture fans\u0027 attention. Its magic uses the money earned from performances for defense! The frills and tassels accentuate any performance!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00034c357438d700",
+      "hash": "0x00034C357438D700",
+      "layer": "surface",
+      "mapFile": "MainField/D-3_Static.bcett.byml.zs",
+      "mapUnit": "D-3",
+      "position": {
+        "x": -1584.779,
+        "y": 212.8396,
+        "z": -1783.2454
+      },
+      "reward": {
+        "actor": "Armor_025_Upper",
+        "name": "Ruby Body Jewelry",
+        "caption": "Luxurious body jewelry. It\u0027s decorated with a ruby, which harnesses the power of fire to grant resistance to the cold.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00034c357438dd04",
+      "hash": "0x00034C357438DD04",
+      "layer": "surface",
+      "mapFile": "MainField/D-3_Static.bcett.byml.zs",
+      "mapUnit": "D-3",
+      "position": {
+        "x": -1572.3295,
+        "y": 212.83952,
+        "z": -1824.1412
+      },
+      "reward": {
+        "actor": "Armor_025_Lower",
+        "name": "Ruby Jeweled Thong",
+        "caption": "Luxurious body jewelry. It\u0027s decorated with a ruby, which harnesses the power of fire to grant resistance to the cold.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000bf805ed31884a",
+      "hash": "0x000BF805ED31884A",
+      "layer": "surface",
+      "mapFile": "MainField/D-5_Static.bcett.byml.zs",
+      "mapUnit": "D-5",
+      "position": {
+        "x": -1621.0519,
+        "y": 247.36763,
+        "z": 699.48065
+      },
+      "reward": {
+        "actor": "Armor_024_Upper",
+        "name": "Diamond Body Jewelry",
+        "caption": "Luxurious body jewelry, wreathed in laurels and set with diamonds that harness the power of light to grant strength to the wearer.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000bf805ed318ac0",
+      "hash": "0x000BF805ED318AC0",
+      "layer": "surface",
+      "mapFile": "MainField/D-5_Static.bcett.byml.zs",
+      "mapUnit": "D-5",
+      "position": {
+        "x": -1621.0352,
+        "y": 247.36765,
+        "z": 676.55035
+      },
+      "reward": {
+        "actor": "Armor_024_Lower",
+        "name": "Diamond Leg Jewelry",
+        "caption": "Luxurious body jewelry, wreathed in laurels and set with diamonds that harness the power of light to grant strength to the wearer.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00250717bc4faea0",
+      "hash": "0x00250717BC4FAEA0",
+      "layer": "surface",
+      "mapFile": "MainField/D-7_Static.bcett.byml.zs",
+      "mapUnit": "D-7",
+      "position": {
+        "x": -1657.4146,
+        "y": 101.09541,
+        "z": 2058.5513
+      },
+      "reward": {
+        "actor": "Armor_026_Upper",
+        "name": "Sapphire Necklace",
+        "caption": "Sapphires have enhanced this necklace so that you can deal with how hot the desert and beach sands can get.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00250717bc4faee0",
+      "hash": "0x00250717BC4FAEE0",
+      "layer": "surface",
+      "mapFile": "MainField/D-7_Static.bcett.byml.zs",
+      "mapUnit": "D-7",
+      "position": {
+        "x": -1721.703,
+        "y": 126.463,
+        "z": 2065.2969
+      },
+      "reward": {
+        "actor": "Armor_026_Lower",
+        "name": "Sapphire Sandals",
+        "caption": "Sapphires have enhanced these sandals so that you can deal with how hot the desert and beach sands can get.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000c8fa28fb56b5c",
+      "hash": "0x000C8FA28FB56B5C",
+      "layer": "surface",
+      "mapFile": "MainField/D-8_Static.bcett.byml.zs",
+      "mapUnit": "D-8",
+      "position": {
+        "x": -1929.3622,
+        "y": 242.80426,
+        "z": 3565.6577
+      },
+      "reward": {
+        "actor": "Armor_Minecraft_Head",
+        "name": "Block Crafted Helm",
+        "caption": "Helm resembling Zelda! The materials to Craft this helm were Mined in a faraway land. Exterior slows falling for more mobility in freefall. Would the additional mobility let you build something else?",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000c8fa28fb56bac",
+      "hash": "0x000C8FA28FB56BAC",
+      "layer": "surface",
+      "mapFile": "MainField/D-8_Static.bcett.byml.zs",
+      "mapUnit": "D-8",
+      "position": {
+        "x": -1259.9329,
+        "y": 366.2539,
+        "z": 3919.5881
+      },
+      "reward": {
+        "actor": "Armor_CowBoy_Upper",
+        "name": "Cowgirl Vest",
+        "caption": "Cutting edge of Hyrulean range fashion. This vest protects from the hard work of cattle drivin\u0027 and horse ridin\u0027.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000c8fa28fb56c76",
+      "hash": "0x000C8FA28FB56C76",
+      "layer": "surface",
+      "mapFile": "MainField/D-8_Static.bcett.byml.zs",
+      "mapUnit": "D-8",
+      "position": {
+        "x": -1283.1354,
+        "y": 371.90323,
+        "z": 3956.091
+      },
+      "reward": {
+        "actor": "Armor_CowBoy_Lower",
+        "name": "Cowgirl Chaps",
+        "caption": "Cutting edge of Hyrulean range fashion. These chaps protect from the hard work of cattle drivin\u0027 and horse ridin\u0027.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000c8fa28fb56d64",
+      "hash": "0x000C8FA28FB56D64",
+      "layer": "surface",
+      "mapFile": "MainField/D-8_Static.bcett.byml.zs",
+      "mapUnit": "D-8",
+      "position": {
+        "x": -1296.102,
+        "y": 371.2996,
+        "z": 3936.0093
+      },
+      "reward": {
+        "actor": "Armor_CowBoy_Head",
+        "name": "Cowgirl Hat",
+        "caption": "Cutting edge of Hyrulean range fashion. This hat protects from the hard work of cattle drivin\u0027 and horse ridin\u0027.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00006a2e67a59940",
+      "hash": "0x00006A2E67A59940",
+      "layer": "surface",
+      "mapFile": "MainField/E-4_Static.bcett.byml.zs",
+      "mapUnit": "E-4",
+      "position": {
+        "x": -231.73091,
+        "y": 144.52966,
+        "z": -152.08887
+      },
+      "reward": {
+        "actor": "Armor_SexyGown_Lower",
+        "name": "Elegant Heels",
+        "caption": "Sophisticated heels for elegant royal occasions. Wear them without panties as a bold fashion choice.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00006a2e67a59b64",
+      "hash": "0x00006A2E67A59B64",
+      "layer": "surface",
+      "mapFile": "MainField/E-4_Static.bcett.byml.zs",
+      "mapUnit": "E-4",
+      "position": {
+        "x": -225.76167,
+        "y": 137.53593,
+        "z": -147.87228
+      },
+      "reward": {
+        "actor": "Armor_SexyGown_Upper",
+        "name": "Elegant Gown",
+        "caption": "Sophisticated dress for elegant royal occasions. The plunging neckline will make the crowd ooh and ahh!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00006a2e67a59d20",
+      "hash": "0x00006A2E67A59D20",
+      "layer": "surface",
+      "mapFile": "MainField/E-4_Static.bcett.byml.zs",
+      "mapUnit": "E-3",
+      "position": {
+        "x": -419.906,
+        "y": 128.03572,
+        "z": -1083.4601
+      },
+      "reward": {
+        "actor": "Armor_BunnyBondage_Upper",
+        "name": "Zonai Sleeves of Binding",
+        "caption": "Wearing these Zonai sleeves causes your chest to heat up. You can feel these clothes want you to surrender control. What did the Zonai use these for? ~oooh.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00006a2e67a59dce",
+      "hash": "0x00006A2E67A59DCE",
+      "layer": "surface",
+      "mapFile": "MainField/E-4_Static.bcett.byml.zs",
+      "mapUnit": "E-4",
+      "position": {
+        "x": -233.7378,
+        "y": 144.52966,
+        "z": -149.77594
+      },
+      "reward": {
+        "actor": "Armor_SexyGown_Head",
+        "name": "Elegant Braid",
+        "caption": "Sophisticated braid for elegant royal occasions. The Silent Princess you added is the perfect touch!",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00006a2e67a59e20",
+      "hash": "0x00006A2E67A59E20",
+      "layer": "surface",
+      "mapFile": "MainField/E-4_Static.bcett.byml.zs",
+      "mapUnit": "E-3",
+      "position": {
+        "x": -462.21158,
+        "y": 127.4699,
+        "z": -1042.9156
+      },
+      "reward": {
+        "actor": "Armor_BunnyBondage_Head",
+        "name": "Zonai Hairband of Binding",
+        "caption": "Wearing this Zonai item leaves you absolutely speechless. ~oooh. So wrong, yet there\u0027s something about it that\u0027s just so appealing...",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00006a2e67a59fec",
+      "hash": "0x00006A2E67A59FEC",
+      "layer": "surface",
+      "mapFile": "MainField/E-4_Static.bcett.byml.zs",
+      "mapUnit": "E-3",
+      "position": {
+        "x": -440.70703,
+        "y": 127.473885,
+        "z": -1039.1466
+      },
+      "reward": {
+        "actor": "Armor_BunnyBondage_Lower",
+        "name": "Zonai Boots of Binding",
+        "caption": "Wearing these Zonai boots causes your insides to heat up. You can feel this clothing wants you to surrender control. What did the Zonai use these for? ~oooh.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00004fa57b3c9d50",
+      "hash": "0x00004FA57B3C9D50",
+      "layer": "surface",
+      "mapFile": "MainField/E-6_Static.bcett.byml.zs",
+      "mapUnit": "E-6",
+      "position": {
+        "x": -805.77655,
+        "y": 247.36348,
+        "z": 1968.2025
+      },
+      "reward": {
+        "actor": "Armor_N64Zelda_Head",
+        "name": "Z69 Gemstone",
+        "caption": "Special prismatic gemstone in an unusual shape. Equip it to take on the aspect of a body as strong as stone.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00061bca723b699c",
+      "hash": "0x00061BCA723B699C",
+      "layer": "surface",
+      "mapFile": "MainField/E-7_Static.bcett.byml.zs",
+      "mapUnit": "E-7",
+      "position": {
+        "x": -933.5111,
+        "y": 183.74356,
+        "z": 2204.6711
+      },
+      "reward": {
+        "actor": "Armor_BeeGirl_Head",
+        "name": "Honey Bee Headband",
+        "caption": "Headband from a special club that\u0027s as sweet as honey~ Wearing it will help you blend in with the famous Honey Bee Dancers.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00061bca723b6bc8",
+      "hash": "0x00061BCA723B6BC8",
+      "layer": "surface",
+      "mapFile": "MainField/E-7_Static.bcett.byml.zs",
+      "mapUnit": "E-7",
+      "position": {
+        "x": -932.8485,
+        "y": 179.43546,
+        "z": 2208.0925
+      },
+      "reward": {
+        "actor": "Armor_BeeGirl_Lower",
+        "name": "Honey Bee High Heels",
+        "caption": "High heels from a special club that\u0027s as sweet as honey~ Wearing them will help you blend in with the famous Honey Bee Dancers.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00061bca723b6f38",
+      "hash": "0x00061BCA723B6F38",
+      "layer": "surface",
+      "mapFile": "MainField/E-7_Static.bcett.byml.zs",
+      "mapUnit": "E-7",
+      "position": {
+        "x": -931.34357,
+        "y": 187.47177,
+        "z": 2208.2576
+      },
+      "reward": {
+        "actor": "Armor_BeeGirl_Upper",
+        "name": "Honey Bee Suit",
+        "caption": "Bee suit from a special club that\u0027s as sweet as honey~ Wearing it will help you blend in with the famous Honey Bee Dancers.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000031b5db7a62b4",
+      "hash": "0x000031B5DB7A62B4",
+      "layer": "surface",
+      "mapFile": "MainField/F-1_Static.bcett.byml.zs",
+      "mapUnit": "F-1",
+      "position": {
+        "x": 378.9531,
+        "y": 291.89035,
+        "z": -3207.9597
+      },
+      "reward": {
+        "actor": "Armor_CatGirl_Head",
+        "name": "Catgirl Headband",
+        "caption": "Amber used in the making of this cyuute headband allows it to strengthen your attacks. What a pretty pussy cat!",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000031b5db7a73d0",
+      "hash": "0x000031B5DB7A73D0",
+      "layer": "surface",
+      "mapFile": "MainField/F-1_Static.bcett.byml.zs",
+      "mapUnit": "F-1",
+      "position": {
+        "x": 375.32367,
+        "y": 290.4001,
+        "z": -3221.6265
+      },
+      "reward": {
+        "actor": "Armor_CatGirl_Lower",
+        "name": "Catgirl Bikini Bottoms",
+        "caption": "Amber used in the making of this cyuute bikini allows it to strengthen your attacks. What a pretty pussy cat!",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000031b5db7a7512",
+      "hash": "0x000031B5DB7A7512",
+      "layer": "surface",
+      "mapFile": "MainField/F-1_Static.bcett.byml.zs",
+      "mapUnit": "F-1",
+      "position": {
+        "x": 375.53867,
+        "y": 291.8908,
+        "z": -3194.1099
+      },
+      "reward": {
+        "actor": "Armor_CatGirl_Upper",
+        "name": "Catgirl Bikini Top",
+        "caption": "Amber used in the making of this cyuute bikini allows it to strengthen your attacks. What a pretty pussy cat!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0002f00ff118af26",
+      "hash": "0x0002F00FF118AF26",
+      "layer": "surface",
+      "mapFile": "MainField/F-3_Static.bcett.byml.zs",
+      "mapUnit": "F-3",
+      "position": {
+        "x": 62.409454,
+        "y": 279.8018,
+        "z": -1917.5775
+      },
+      "reward": {
+        "actor": "Armor_176_Upper",
+        "name": "Korok Bikini Bra",
+        "caption": "Bikini top made from the Great Deku Tree\u0027s leaves. They make a surprisingly good bra!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0002f00ff118b6e8",
+      "hash": "0x0002F00FF118B6E8",
+      "layer": "surface",
+      "mapFile": "MainField/F-3_Static.bcett.byml.zs",
+      "mapUnit": "F-3",
+      "position": {
+        "x": 83.91425,
+        "y": 272.31863,
+        "z": -1877.978
+      },
+      "reward": {
+        "actor": "Armor_176_Lower",
+        "name": "Korok Thong Bikini",
+        "caption": "Bikini bottoms that make you feel close to nature. Wearing them makes you want an apple!",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0001178b500803b4",
+      "hash": "0x0001178B500803B4",
+      "layer": "surface",
+      "mapFile": "MainField/F-5_Static.bcett.byml.zs",
+      "mapUnit": "F-5",
+      "position": {
+        "x": 127.04483,
+        "y": 127.668564,
+        "z": 222.5896
+      },
+      "reward": {
+        "actor": "Armor_CowGirl_Head",
+        "name": "Milk Maid Headband",
+        "caption": "Uniform of the waitresses of Milkers, a very popular restaurant started in a neighboring kingdom to the south. Is the southern heat why it shows so much skin, you wonder?",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0001178b50080630",
+      "hash": "0x0001178B50080630",
+      "layer": "surface",
+      "mapFile": "MainField/F-5_Static.bcett.byml.zs",
+      "mapUnit": "F-5",
+      "position": {
+        "x": 76.52734,
+        "y": 126.829575,
+        "z": 277.72443
+      },
+      "reward": {
+        "actor": "Armor_CowGirl_Upper",
+        "name": "Milk Maid Top",
+        "caption": "Uniform of the waitresses of Milkers, a very popular restaurant started in a neighboring kingdom to the south. Is the southern heat why it shows so much skin, you wonder?",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0001178b50080796",
+      "hash": "0x0001178B50080796",
+      "layer": "surface",
+      "mapFile": "MainField/F-5_Static.bcett.byml.zs",
+      "mapUnit": "F-5",
+      "position": {
+        "x": 163.41225,
+        "y": 127.57255,
+        "z": 220.21619
+      },
+      "reward": {
+        "actor": "Armor_CowGirl_Lower",
+        "name": "Milk Maid Stockings",
+        "caption": "Uniform of the waitresses of Milkers, a very popular restaurant started in a neighboring kingdom to the south. Is the southern heat why it shows so much skin, you wonder?",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000284939954cec2",
+      "hash": "0x000284939954CEC2",
+      "layer": "surface",
+      "mapFile": "MainField/F-7_Static.bcett.byml.zs",
+      "mapUnit": "F-7",
+      "position": {
+        "x": 132.92711,
+        "y": 100.48131,
+        "z": 2759.4685
+      },
+      "reward": {
+        "actor": "Armor_PyraNrm_Upper",
+        "name": "Blade Armor Core",
+        "caption": "An armor core from a legendary Blade \u0022Pyra\u0022. It\u0027s made of more advanced technology than the Sheikah possessed.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000284939954cf58",
+      "hash": "0x000284939954CF58",
+      "layer": "surface",
+      "mapFile": "MainField/F-7_Static.bcett.byml.zs",
+      "mapUnit": "F-7",
+      "position": {
+        "x": 132.7403,
+        "y": 92.39475,
+        "z": 2735.4148
+      },
+      "reward": {
+        "actor": "Armor_PyraNrm_Head",
+        "name": "Blade Tiara",
+        "caption": "A futuristic tiara made of supercooled metals for living weapons called Blades. This one is \u0022Pyra\u0022.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000284939954d054",
+      "hash": "0x000284939954D054",
+      "layer": "surface",
+      "mapFile": "MainField/F-7_Static.bcett.byml.zs",
+      "mapUnit": "F-7",
+      "position": {
+        "x": 132.24095,
+        "y": 104.31734,
+        "z": 2749.3115
+      },
+      "reward": {
+        "actor": "Armor_PyraNrm_Lower",
+        "name": "Blade Shorts",
+        "caption": "Futuristic clothing made of heat-displacing fabrics for living weapons called Blades. This one is \u0022Pyra\u0022.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000284939954d9b6",
+      "hash": "0x000284939954D9B6",
+      "layer": "surface",
+      "mapFile": "MainField/F-7_Static.bcett.byml.zs",
+      "mapUnit": "F-7",
+      "position": {
+        "x": 875.19025,
+        "y": 122.24661,
+        "z": 2356.1814
+      },
+      "reward": {
+        "actor": "Armor_GoddessDressOG_Upper",
+        "name": "Ceremonial Dress",
+        "caption": "The ceremonial dress you wore to seek the Goddess\u0027 blessing for the power of light. Blessed by the Triforce of Wisdom.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000087b8ae106c70",
+      "hash": "0x000087B8AE106C70",
+      "layer": "surface",
+      "mapFile": "MainField/F-8_Static.bcett.byml.zs",
+      "mapUnit": "F-8",
+      "position": {
+        "x": 927.35474,
+        "y": 106.291176,
+        "z": 3894.2786
+      },
+      "reward": {
+        "actor": "Armor_PeachBikini_Head",
+        "name": "Peachy Glasses",
+        "caption": "Stylish glasses from an artisan craftsman going by the name Mario. The collection is named for a foreign princess.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000087b8ae106ca8",
+      "hash": "0x000087B8AE106CA8",
+      "layer": "surface",
+      "mapFile": "MainField/F-8_Static.bcett.byml.zs",
+      "mapUnit": "F-8",
+      "position": {
+        "x": 823.3285,
+        "y": 105.966125,
+        "z": 3917.4424
+      },
+      "reward": {
+        "actor": "Armor_PeachBikini_Upper",
+        "name": "Peachy Bikini Top",
+        "caption": "Stylish bikini from an artisan craftsman going by the name Mario. The collection is named for a foreign princess.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000087b8ae106d4c",
+      "hash": "0x000087B8AE106D4C",
+      "layer": "surface",
+      "mapFile": "MainField/F-8_Static.bcett.byml.zs",
+      "mapUnit": "F-8",
+      "position": {
+        "x": 530.0487,
+        "y": 153.41576,
+        "z": 3452.1492
+      },
+      "reward": {
+        "actor": "Armor_RoyalRiding_Upper",
+        "name": "Royal Riding Jacket",
+        "caption": "Dignified royal uniform for Hyrule\u0027s Riding Club. It\u0027s made of lightweight materials and is both stylish and practical. Recently reproduced and made available at your request.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000087b8ae106ee0",
+      "hash": "0x000087B8AE106EE0",
+      "layer": "surface",
+      "mapFile": "MainField/F-8_Static.bcett.byml.zs",
+      "mapUnit": "F-8",
+      "position": {
+        "x": 531.4933,
+        "y": 152.39233,
+        "z": 3464.0527
+      },
+      "reward": {
+        "actor": "Armor_RoyalRiding_Head",
+        "name": "Royal Riding Hat",
+        "caption": "This spiffy hat is part of the uniform for Hyrule\u0027s Riding Club. Lighter than it looks and easy to move around in. Recently reproduced and made available at your request.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000087b8ae106f64",
+      "hash": "0x000087B8AE106F64",
+      "layer": "surface",
+      "mapFile": "MainField/F-8_Static.bcett.byml.zs",
+      "mapUnit": "F-8",
+      "position": {
+        "x": 535.94696,
+        "y": 152.26561,
+        "z": 3438.9539
+      },
+      "reward": {
+        "actor": "Armor_Violynne_Lower",
+        "name": "Hylian Bard Boots",
+        "caption": "Enchanted boots designed to capture fans\u0027 attention. Their magic uses the money earned from performances for defense!",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000087b8ae106fc2",
+      "hash": "0x000087B8AE106FC2",
+      "layer": "surface",
+      "mapFile": "MainField/F-8_Static.bcett.byml.zs",
+      "mapUnit": "F-8",
+      "position": {
+        "x": 723.0558,
+        "y": 106.20041,
+        "z": 3932.7122
+      },
+      "reward": {
+        "actor": "Armor_PeachBikini_Lower",
+        "name": "Peachy Bikini Bottoms",
+        "caption": "Stylish bikini from an artisan craftsman going by the name Mario. The collection is named for a foreign princess.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000087b8ae10701c",
+      "hash": "0x000087B8AE10701C",
+      "layer": "surface",
+      "mapFile": "MainField/F-8_Static.bcett.byml.zs",
+      "mapUnit": "F-8",
+      "position": {
+        "x": 510.02682,
+        "y": 152.8286,
+        "z": 3459.4702
+      },
+      "reward": {
+        "actor": "Armor_RoyalRiding_Lower",
+        "name": "Royal Riding Boots",
+        "caption": "These boots are part of the royal uniform for Hyrule\u0027s Riding Club. They\u0027re a fine blend of style and function. Recently reproduced and made available at your request.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000c9ebe9ca3a8b0",
+      "hash": "0x000C9EBE9CA3A8B0",
+      "layer": "surface",
+      "mapFile": "MainField/G-3_Static.bcett.byml.zs",
+      "mapUnit": "G-3",
+      "position": {
+        "x": 1052.3763,
+        "y": 127.55112,
+        "z": -1140.6428
+      },
+      "reward": {
+        "actor": "Armor_Violynne_Head",
+        "name": "Hylian Bard Hairstyle",
+        "caption": "An enchanted haircut designed to capture fans\u0027 attention. It\u0027s easy to dye if you need a change of pace! Its magic uses the money earned from performances for defense.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00001c0e7b01f4fe",
+      "hash": "0x00001C0E7B01F4FE",
+      "layer": "surface",
+      "mapFile": "MainField/G-8_Static.bcett.byml.zs",
+      "mapUnit": "G-8",
+      "position": {
+        "x": 1921.0093,
+        "y": 374.56964,
+        "z": 3110.4932
+      },
+      "reward": {
+        "actor": "Armor_027_Upper",
+        "name": "Topaz Jeweled Necklace",
+        "caption": "Body jewelry made by Gerudo craft workers. It\u0027s made with topaz, a gem that harnesses the power of lightning to boost resistance.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00001c0e7b01f78c",
+      "hash": "0x00001C0E7B01F78C",
+      "layer": "surface",
+      "mapFile": "MainField/G-8_Static.bcett.byml.zs",
+      "mapUnit": "G-8",
+      "position": {
+        "x": 1959.8877,
+        "y": 316.72412,
+        "z": 3020.5874
+      },
+      "reward": {
+        "actor": "Armor_027_Lower",
+        "name": "Topaz Jeweled Garter",
+        "caption": "Body jewelry made by Gerudo craft workers. It\u0027s made with topaz, a gem that harnesses the power of lightning to boost resistance.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0001632535bcc8ca",
+      "hash": "0x0001632535BCC8CA",
+      "layer": "surface",
+      "mapFile": "MainField/H-1_Static.bcett.byml.zs",
+      "mapUnit": "H-1",
+      "position": {
+        "x": 2157.8713,
+        "y": 487.8986,
+        "z": -3140.3665
+      },
+      "reward": {
+        "actor": "Armor_183_Lower",
+        "name": "Vah Rudania Divine Boots",
+        "caption": "Boots worn by a warrior who protected Gorons in a time beyond memory. They are said to deepen the bond with the Gorons when worn by a Hylian.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0028b149cc37ab4e",
+      "hash": "0x0028B149CC37AB4E",
+      "layer": "surface",
+      "mapFile": "MainField/H-2_Static.bcett.byml.zs",
+      "mapUnit": "H-2",
+      "position": {
+        "x": 2304.7515,
+        "y": 622.9396,
+        "z": -2951.9434
+      },
+      "reward": {
+        "actor": "Armor_183_Upper",
+        "name": "Vah Rudania Divine Armor",
+        "caption": "Armor worn by a warrior who protected Gorons in a time beyond memory. It is said to deepen the bond with the Gorons when worn by a Hylian.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000b437dd69b499c",
+      "hash": "0x000B437DD69B499C",
+      "layer": "surface",
+      "mapFile": "MainField/H-4_Static.bcett.byml.zs",
+      "mapUnit": "H-4",
+      "position": {
+        "x": 2386.8076,
+        "y": 116.88074,
+        "z": -245.78021
+      },
+      "reward": {
+        "actor": "Armor_Octorok_Head",
+        "name": "Amorous Octorok",
+        "caption": "It\u0027s super friendly! It prefers to ride on your head. Its long tentacles make it hard to wear much else~",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0001dd8a7e8ded9c",
+      "hash": "0x0001DD8A7E8DED9C",
+      "layer": "surface",
+      "mapFile": "MainField/H-8_Static.bcett.byml.zs",
+      "mapUnit": "H-8",
+      "position": {
+        "x": 2880.919,
+        "y": 105.95602,
+        "z": 3431.073
+      },
+      "reward": {
+        "actor": "Armor_HawaiiFlowers_Lower",
+        "name": "Ruby Silk Swimwear",
+        "caption": "Silk used in this swimwear was woven with a ruby spindle. The technique was developed on a faraway northern island. Its warmth lets you enjoy even cold beaches in style.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0001dd8a7e8dedcc",
+      "hash": "0x0001DD8A7E8DEDCC",
+      "layer": "surface",
+      "mapFile": "MainField/H-8_Static.bcett.byml.zs",
+      "mapUnit": "H-8",
+      "position": {
+        "x": 2866.869,
+        "y": 134.63132,
+        "z": 3474.9775
+      },
+      "reward": {
+        "actor": "Armor_HawaiiFlowers_Upper",
+        "name": "Ruby Flower Lei",
+        "caption": "Flowers for this lei were grown in ruby- rich soil. The technique was developed on a faraway northern island. The warmth lets you enjoy even cold beaches in style.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0001dd8a7e8dedd8",
+      "hash": "0x0001DD8A7E8DEDD8",
+      "layer": "surface",
+      "mapFile": "MainField/H-8_Static.bcett.byml.zs",
+      "mapUnit": "H-8",
+      "position": {
+        "x": 2589.2734,
+        "y": 283.88272,
+        "z": 3531.6025
+      },
+      "reward": {
+        "actor": "Armor_RedRibbon_Head",
+        "name": "Royal Gift Wrap",
+        "caption": "A fantastically elegant ribbon which you can use in wrapping a most splendid gift. What should you wrap? Perhaps... Yes! That would be perfect!",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0001dd8a7e8def0a",
+      "hash": "0x0001DD8A7E8DEF0A",
+      "layer": "surface",
+      "mapFile": "MainField/H-8_Static.bcett.byml.zs",
+      "mapUnit": "H-8",
+      "position": {
+        "x": 2940.1006,
+        "y": 99.398994,
+        "z": 3377.7305
+      },
+      "reward": {
+        "actor": "Armor_HawaiiFlowers_Head",
+        "name": "Ruby Woven Sunhat",
+        "caption": "Hat set with a ruby, a gem with the power of fire to make cold beaches more bearable. The brim can keep sun or snow out of your eyes.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000661f474ae6180",
+      "hash": "0x000661F474AE6180",
+      "layer": "surface",
+      "mapFile": "MainField/I-1_Static.bcett.byml.zs",
+      "mapUnit": "I-1",
+      "position": {
+        "x": 3142.6445,
+        "y": 212.7422,
+        "z": -3392.2385
+      },
+      "reward": {
+        "actor": "Armor_172_Lower",
+        "name": "Majora\u0027s Poulaines",
+        "caption": "An eerie pair of shoes passed down from ancient times. Wearing it makes it harder for certain enemies to spot you. It\u0027s a rather rare find.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000661f474ae6220",
+      "hash": "0x000661F474AE6220",
+      "layer": "surface",
+      "mapFile": "MainField/I-1_Static.bcett.byml.zs",
+      "mapUnit": "I-1",
+      "position": {
+        "x": 3393.7278,
+        "y": 179.15375,
+        "z": -3540.0747
+      },
+      "reward": {
+        "actor": "Armor_172_Upper",
+        "name": "Majora\u0027s Habiliment",
+        "caption": "An eerie vestment passed down from ancient times. Wearing it makes it harder for certain enemies to spot you. It\u0027s a rather rare find!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0000f67648d2dd2a",
+      "hash": "0x0000F67648D2DD2A",
+      "layer": "surface",
+      "mapFile": "MainField/I-2_Static.bcett.byml.zs",
+      "mapUnit": "I-2",
+      "position": {
+        "x": 3761.9607,
+        "y": 108.08044,
+        "z": -2681.5227
+      },
+      "reward": {
+        "actor": "Armor_GoddessDressOG_Lower",
+        "name": "Ceremonial Sandals",
+        "caption": "Ceremonial sandals you wore to seek the Goddess\u0027 blessing for the power of light. Blessed by the Triforce of Wisdom.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00038b4c47e039a0",
+      "hash": "0x00038B4C47E039A0",
+      "layer": "surface",
+      "mapFile": "MainField/I-3_Static.bcett.byml.zs",
+      "mapUnit": "I-3",
+      "position": {
+        "x": 3739.8025,
+        "y": 198.24883,
+        "z": -1677.4407
+      },
+      "reward": {
+        "actor": "Armor_Jogging_Upper",
+        "name": "Sporty Jacket",
+        "caption": "A sporty jacket made from a special material that\u0027s stretchable and conforms to your body shape.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00038b4c47e039d0",
+      "hash": "0x00038B4C47E039D0",
+      "layer": "surface",
+      "mapFile": "MainField/I-3_Static.bcett.byml.zs",
+      "mapUnit": "I-3",
+      "position": {
+        "x": 3737.2793,
+        "y": 195.00021,
+        "z": -1667.7062
+      },
+      "reward": {
+        "actor": "Armor_JoggingAlt_Upper",
+        "name": "Sporty Shirt",
+        "caption": "A sporty shirt made from a special material that\u0027s stretchable and conforms to your body shape.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00038b4c47e03b5c",
+      "hash": "0x00038B4C47E03B5C",
+      "layer": "surface",
+      "mapFile": "MainField/I-3_Static.bcett.byml.zs",
+      "mapUnit": "I-3",
+      "position": {
+        "x": 3752.8357,
+        "y": 203.40439,
+        "z": -1674.4938
+      },
+      "reward": {
+        "actor": "Armor_Jogging_Lower",
+        "name": "Sporty Leggings",
+        "caption": "Sporty leggings made from a special material that\u0027s stretchable and conforms to your body shape.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00038b4c47e03cc8",
+      "hash": "0x00038B4C47E03CC8",
+      "layer": "surface",
+      "mapFile": "MainField/I-3_Static.bcett.byml.zs",
+      "mapUnit": "I-3",
+      "position": {
+        "x": 3751.222,
+        "y": 206.9944,
+        "z": -1679.2637
+      },
+      "reward": {
+        "actor": "Armor_Jogging_Head",
+        "name": "Sporty Brimmed Cap",
+        "caption": "A sporty hat made from a special material that\u0027s stretchable and conforms to your head.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000008c802227000",
+      "hash": "0x000008C802227000",
+      "layer": "surface",
+      "mapFile": "MainField/I-4_Static.bcett.byml.zs",
+      "mapUnit": "I-4",
+      "position": {
+        "x": 3246.0017,
+        "y": 252.14557,
+        "z": -410.3539
+      },
+      "reward": {
+        "actor": "Armor_ZoraSwimsuit_Upper",
+        "name": "Zora Royal Sash",
+        "caption": "A magnificent sash styled for Zora royalty. You feel compelled to wear it to honor your friend Mipha. This timeline was so cruel to her...",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000008c802227178",
+      "hash": "0x000008C802227178",
+      "layer": "surface",
+      "mapFile": "MainField/I-4_Static.bcett.byml.zs",
+      "mapUnit": "I-4",
+      "position": {
+        "x": 3328.622,
+        "y": 239.3803,
+        "z": -530.08636
+      },
+      "reward": {
+        "actor": "Armor_ZoraSwimsuit_Head",
+        "name": "Zora Royal Headdress",
+        "caption": "A magnificent headdress styled for royalty. You feel compelled to style your hair to honor your friend Mipha. This timeline was so cruel to her...",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000008c8022272f4",
+      "hash": "0x000008C8022272F4",
+      "layer": "surface",
+      "mapFile": "MainField/I-4_Static.bcett.byml.zs",
+      "mapUnit": "I-4",
+      "position": {
+        "x": 3294.063,
+        "y": 252.14543,
+        "z": -388.76233
+      },
+      "reward": {
+        "actor": "Armor_ZoraSwimsuit_Lower",
+        "name": "Zora Royal Anklets",
+        "caption": "Magnificent anklets styled for Zora royalty. You feel compelled to wear them to honor your friend Mipha. This timeline was so cruel to her...",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0006a5931c1a867c",
+      "hash": "0x0006A5931C1A867C",
+      "layer": "surface",
+      "mapFile": "MainField/I-5_Static.bcett.byml.zs",
+      "mapUnit": "I-5",
+      "position": {
+        "x": 3000.8306,
+        "y": 342.0104,
+        "z": 231.77138
+      },
+      "reward": {
+        "actor": "Armor_181_Upper",
+        "name": "Vah Ruta Divine Chestplate",
+        "caption": "Chestplate worn by a warrior who protected the Zora in a time beyond memory. It\u0027s said to deepen the bond with the Zora when worn by a Hylian.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0006a5931c1a8790",
+      "hash": "0x0006A5931C1A8790",
+      "layer": "surface",
+      "mapFile": "MainField/I-5_Static.bcett.byml.zs",
+      "mapUnit": "H-5",
+      "position": {
+        "x": 2993.825,
+        "y": 365.84015,
+        "z": 258.1913
+      },
+      "reward": {
+        "actor": "Armor_181_Lower",
+        "name": "Vah Ruta Divine Greaves",
+        "caption": "Greaves worn by a warrior who protected the Zora in a time beyond memory. They\u0027re said to deepen the bond with the Zora when worn by a Hylian.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00055c10f6d82d80",
+      "hash": "0x00055C10F6D82D80",
+      "layer": "surface",
+      "mapFile": "MainField/I-6_Static.bcett.byml.zs",
+      "mapUnit": "I-6",
+      "position": {
+        "x": 3908.2756,
+        "y": 571.4769,
+        "z": 1327.1781
+      },
+      "reward": {
+        "actor": "Armor_GoddessDressOG_Head",
+        "name": "Ceremonial Hairstyle",
+        "caption": "Ceremonial hairstyle you wore to seek the Goddess\u0027 blessing for the power of light. Blessed by the Triforce of Wisdom.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000c330cc4b625c2",
+      "hash": "0x000C330CC4B625C2",
+      "layer": "surface",
+      "mapFile": "MainField/I-7_Static.bcett.byml.zs",
+      "mapUnit": "I-7",
+      "position": {
+        "x": 3468.6467,
+        "y": 232.69719,
+        "z": 2093.678
+      },
+      "reward": {
+        "actor": "Armor_Oktoberfest_Head",
+        "name": "Festival Twin Braids",
+        "caption": "Festival hairstyle meant to be worn by young women in celebration of drinking and lascivious activity.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000c330cc4b62694",
+      "hash": "0x000C330CC4B62694",
+      "layer": "surface",
+      "mapFile": "MainField/I-7_Static.bcett.byml.zs",
+      "mapUnit": "I-7",
+      "position": {
+        "x": 3484.584,
+        "y": 236.88503,
+        "z": 2108.3845
+      },
+      "reward": {
+        "actor": "Armor_Oktoberfest_Lower",
+        "name": "Festival Shoes",
+        "caption": "Festival clothing meant to be worn by young women in celebration of drinking and lascivious activity.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000c330cc4b62800",
+      "hash": "0x000C330CC4B62800",
+      "layer": "surface",
+      "mapFile": "MainField/I-7_Static.bcett.byml.zs",
+      "mapUnit": "I-7",
+      "position": {
+        "x": 3473.3179,
+        "y": 232.81566,
+        "z": 2121.8276
+      },
+      "reward": {
+        "actor": "Armor_Oktoberfest_Upper",
+        "name": "Festival Corset Dress",
+        "caption": "Festival clothing meant to be worn by young women. It accentuates certain assets nicely!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000c330cc4b628b0",
+      "hash": "0x000C330CC4B628B0",
+      "layer": "surface",
+      "mapFile": "MainField/I-7_Static.bcett.byml.zs",
+      "mapUnit": "I-7",
+      "position": {
+        "x": 3298.8984,
+        "y": 216.02078,
+        "z": 2298.7651
+      },
+      "reward": {
+        "actor": "Armor_Default01_Lower",
+        "name": "Well-Worn House Slippers",
+        "caption": "You had house slippers just like them in your world. Wearing them makes you sentimental about your home. Try making dinner wearing just these!",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000c330cc4b62942",
+      "hash": "0x000C330CC4B62942",
+      "layer": "surface",
+      "mapFile": "MainField/I-7_Static.bcett.byml.zs",
+      "mapUnit": "I-7",
+      "position": {
+        "x": 3309.5881,
+        "y": 236.41455,
+        "z": 2297.3113
+      },
+      "reward": {
+        "actor": "Armor_Default01_Upper",
+        "name": "Well-Worn Cooking Apron",
+        "caption": "You had a cooking apron just like it in your world. Wearing it makes you sentimental about your home. Try making dinner wearing only this!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0004015fe0df5330",
+      "hash": "0x0004015FE0DF5330",
+      "layer": "surface",
+      "mapFile": "MainField/J-1_Static.bcett.byml.zs",
+      "mapUnit": "J-1",
+      "position": {
+        "x": 4795.3677,
+        "y": 105.07617,
+        "z": -3542.7175
+      },
+      "reward": {
+        "actor": "Armor_Minecraft_Upper",
+        "name": "Block Crafted Tunic",
+        "caption": "Tunic resembling Zelda\u0027s! The materials to Craft it were Mined in a faraway land. Exterior slows falling for more mobility in freefall. Would the additional mobility let you build something else?",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0002733af5f91a28",
+      "hash": "0x0002733AF5F91A28",
+      "layer": "surface",
+      "mapFile": "MainField/J-2_Static.bcett.byml.zs",
+      "mapUnit": "J-2",
+      "position": {
+        "x": 4554.413,
+        "y": 115.54352,
+        "z": -2141.612
+      },
+      "reward": {
+        "actor": "Armor_LightDragon_Upper",
+        "name": "Light Priestess Raiment",
+        "caption": "Myths abound of the Light Dragon Priestesses who connected with the dragon. This raiment looks just like the one they supposedly wore. It\u0027s a rather rare find.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0002733af5f91a6c",
+      "hash": "0x0002733AF5F91A6C",
+      "layer": "surface",
+      "mapFile": "MainField/J-2_Static.bcett.byml.zs",
+      "mapUnit": "J-2",
+      "position": {
+        "x": 4532.04,
+        "y": 123.153145,
+        "z": -2164.7756
+      },
+      "reward": {
+        "actor": "Armor_LightDragon_Head",
+        "name": "Light Priestess Tiara",
+        "caption": "Myths abound of the Light Dragon Priestesses who connected with the dragon. This tiara looks just like the one they supposedly wore. It\u0027s a rather rare find.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0002733af5f91a76",
+      "hash": "0x0002733AF5F91A76",
+      "layer": "surface",
+      "mapFile": "MainField/J-2_Static.bcett.byml.zs",
+      "mapUnit": "J-2",
+      "position": {
+        "x": 4543.8486,
+        "y": 115.06695,
+        "z": -2108.0354
+      },
+      "reward": {
+        "actor": "Armor_LightDragon_Lower",
+        "name": "Light Priestess Anklet",
+        "caption": "Myths abound of the Light Dragon Priestesses who connected with the dragon. This anklet looks just like the ones they supposedly wore. It\u0027s a rather rare find.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000bde5743d44b0c",
+      "hash": "0x000BDE5743D44B0C",
+      "layer": "surface",
+      "mapFile": "MainField/J-7_Static.bcett.byml.zs",
+      "mapUnit": "J-7",
+      "position": {
+        "x": 4233.5474,
+        "y": 106.092964,
+        "z": 2817.378
+      },
+      "reward": {
+        "actor": "Armor_Mermaid_Lower",
+        "name": "Ocean Mermaid Scale",
+        "caption": "Mermaid scale said to be able to grant the tail of a Mermaid. When worn, it increases swimming ability tenfold. Could there be a link between Mermaids and Zora-Hylian love?",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000bde5870442fc0",
+      "hash": "0x000BDE5870442FC0",
+      "layer": "surface",
+      "mapFile": "MainField/J-7_Static.bcett.byml.zs",
+      "mapUnit": "J-7",
+      "position": {
+        "x": 4229.8345,
+        "y": 108.46594,
+        "z": 2830.9524
+      },
+      "reward": {
+        "actor": "Armor_Mermaid_Head",
+        "name": "Ocean Star Hairpin",
+        "caption": "Oceanic hair ornament said to be blessed by Mermaids who visited the coasts of the beaches of Hyrule long ago. It is customary to use a fork as a decoration as well.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000bde58a012319a",
+      "hash": "0x000BDE58A012319A",
+      "layer": "surface",
+      "mapFile": "MainField/J-7_Static.bcett.byml.zs",
+      "mapUnit": "J-7",
+      "position": {
+        "x": 4217.8457,
+        "y": 106.23858,
+        "z": 2813.188
+      },
+      "reward": {
+        "actor": "Armor_Mermaid_Upper",
+        "name": "Ocean Shell Bra",
+        "caption": "Oceanic clothing fit for a Mermaid. Wearing it boosts swim speed as well as even more charms that can be seen on land. The Mermaids certainly weren\u0027t worried about being modest!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0030069085d9c600",
+      "hash": "0x0030069085D9C600",
+      "layer": "surface",
+      "mapFile": "MainField/J-8_Static.bcett.byml.zs",
+      "mapUnit": "J-8",
+      "position": {
+        "x": 4911.175,
+        "y": 104.21816,
+        "z": 3702.7656
+      },
+      "reward": {
+        "actor": "Armor_173_Upper",
+        "name": "Twili Shawl",
+        "caption": "A shawl much like the one Midna wore when she fought alongside the Hero of Twilight. It\u0027s a rather rare find.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0030069085d9c860",
+      "hash": "0x0030069085D9C860",
+      "layer": "surface",
+      "mapFile": "MainField/J-8_Static.bcett.byml.zs",
+      "mapUnit": "J-8",
+      "position": {
+        "x": 4730.8174,
+        "y": 107.04682,
+        "z": 3573.1372
+      },
+      "reward": {
+        "actor": "Armor_173_Lower",
+        "name": "Twili Skirt",
+        "caption": "A skirt much like the one Midna wore when she fought alongside the Hero of Twilight. It\u0027s a rather rare find.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "132ba6ba6c36ca64",
+      "hash": "0x132BA6BA6C36CA64",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Map_SKy_Firone_SmallZonauRuins_Island_B_00_Static.bcett.byml.zs",
+      "mapUnit": "F-7",
+      "position": {
+        "x": 680.2847,
+        "y": 840.29956,
+        "z": 2660.1433
+      },
+      "reward": {
+        "actor": "Armor_046B_Head",
+        "name": "Rubber Mask",
+        "caption": "This invaluable mask is resistant to electricity. It is made with something called \u0022rubber,\u0022 an ancient technology that no longer exists in this modern age.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "80228353f021795b",
+      "hash": "0x80228353F021795B",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Pln_Fld_Rito_SkyField_Start_01_Static.bcett.byml.zs",
+      "mapUnit": "C-1",
+      "position": {
+        "x": -2725.9587,
+        "y": 2141.7534,
+        "z": -3212.5425
+      },
+      "reward": {
+        "actor": "Armor_178_Lower",
+        "name": "Zant\u0027s Greaves",
+        "caption": "The ruthless Usurper King of the Twilight Realm wore a guise much like this one... It\u0027s a rather rare find.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "8024a5066ad67d5c",
+      "hash": "0x8024A5066AD67D5C",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Pln_Fld_Rito_SkyField_Start_01_Static.bcett.byml.zs",
+      "mapUnit": "C-2",
+      "position": {
+        "x": -2849.1843,
+        "y": 2142.15,
+        "z": -2765.6953
+      },
+      "reward": {
+        "actor": "Armor_178_Upper",
+        "name": "Zant\u0027s Armor",
+        "caption": "The ruthless Usurper King of the Twilight Realm wore a guise much like this one... It\u0027s a rather rare find.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "fda4d3024a59b973",
+      "hash": "0xFDA4D3024A59B973",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_Firone_H-7_Sky_North_Static.bcett.byml.zs",
+      "mapUnit": "H-6",
+      "position": {
+        "x": 2365.9539,
+        "y": 1965.0428,
+        "z": 1783.2714
+      },
+      "reward": {
+        "actor": "Armor_SunDress_Head",
+        "name": "Sun Sweetheart Glasses",
+        "caption": "Stylish frames with colorful lenses. Only the most fashionable ladies know this secret line from Hateno\u0027s finest designer. You got an early look thanks to your connections!",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "fda4ee3ae95e5d73",
+      "hash": "0xFDA4EE3AE95E5D73",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_Firone_H-7_Sky_North_Static.bcett.byml.zs",
+      "mapUnit": "H-6",
+      "position": {
+        "x": 2325.7185,
+        "y": 1936.2722,
+        "z": 1773.2264
+      },
+      "reward": {
+        "actor": "Armor_SunDress_Lower",
+        "name": "Sun Sweetheart Heels",
+        "caption": "Stylish heels with colorful accents. Only the most fashionable ladies know this secret line from Hateno\u0027s finest designer. You got an early look thanks to your connections!",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "fdaf7bacd586cb73",
+      "hash": "0xFDAF7BACD586CB73",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_Firone_H-7_Sky_North_Static.bcett.byml.zs",
+      "mapUnit": "H-6",
+      "position": {
+        "x": 2325.7263,
+        "y": 1844.3616,
+        "z": 1731.9529
+      },
+      "reward": {
+        "actor": "Armor_SunDress_Upper",
+        "name": "Sun Sweetheart Dress",
+        "caption": "Stylish dress with colorful accents. Only the most fashionable ladies know this secret line from Hateno\u0027s finest designer. You got an early look thanks to your connections!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0ac7bff22b5629c0",
+      "hash": "0x0AC7BFF22B5629C0",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_Gerudo_C-7_Sky_Static.bcett.byml.zs",
+      "mapUnit": "D-7",
+      "position": {
+        "x": -1872.0592,
+        "y": 1260.1346,
+        "z": 2347.1133
+      },
+      "reward": {
+        "actor": "Armor_029_Upper",
+        "name": "Amber Pendants",
+        "caption": "Are these actually meant to be used as clothes?",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "6bcd7e8c65f0c559",
+      "hash": "0x6BCD7E8C65F0C559",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_Gerudo_C-7_Sky_Static.bcett.byml.zs",
+      "mapUnit": "D-7",
+      "position": {
+        "x": -1897.21,
+        "y": 1203.8778,
+        "z": 2373.7415
+      },
+      "reward": {
+        "actor": "Armor_029_Lower",
+        "name": "Amber Jeweled String",
+        "caption": "I don\u0027t think this is actually underwear...",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "8b67498809015fa7",
+      "hash": "0x8B67498809015FA7",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_Lanayru_J-5_Sky_Static.bcett.byml.zs",
+      "mapUnit": "I-6",
+      "position": {
+        "x": 3916.9631,
+        "y": 1469.2266,
+        "z": 1045.6271
+      },
+      "reward": {
+        "actor": "Armor_028_Upper",
+        "name": "Opal Body Jewelry",
+        "caption": "Luxurious body jewelry. Decorated with an opal, which harnesses the power of water to increase swimming speed.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "8b6752e6a4767ca1",
+      "hash": "0x8B6752E6A4767CA1",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_Lanayru_J-5_Sky_Static.bcett.byml.zs",
+      "mapUnit": "I-6",
+      "position": {
+        "x": 3916.0996,
+        "y": 1427.1738,
+        "z": 1069.7966
+      },
+      "reward": {
+        "actor": "Armor_028_Lower",
+        "name": "Opal Jeweled Thong",
+        "caption": "Luxurious body jewelry. It\u0027s decorated with an opal, which harnesses the power of water to increase swimming speed.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "670030f4081f3797",
+      "hash": "0x670030F4081F3797",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_gerudo_A-6_Sky_Static.bcett.byml.zs",
+      "mapUnit": "B-5",
+      "position": {
+        "x": -3478.0693,
+        "y": 2027.0299,
+        "z": 301.09048
+      },
+      "reward": {
+        "actor": "Armor_RosaBikini_Lower",
+        "name": "Star Bikini Bottom",
+        "caption": "Stylish bikini bottoms that\u0027re out of this world! Sure to make a cosmic splash at your next beach outing!",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "670030f4113dcfd6",
+      "hash": "0x670030F4113DCFD6",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_gerudo_A-6_Sky_Static.bcett.byml.zs",
+      "mapUnit": "B-5",
+      "position": {
+        "x": -3477.5093,
+        "y": 2027.031,
+        "z": 338.77225
+      },
+      "reward": {
+        "actor": "Armor_RosaBikini_Upper",
+        "name": "Star Bikini Top",
+        "caption": "Stylish bikini top that\u0027s out of this world! Sure to make a cosmic splash at your next beach outing!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "670030f4113dcfd7",
+      "hash": "0x670030F4113DCFD7",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/Set_SkyIsland_gerudo_A-6_Sky_Static.bcett.byml.zs",
+      "mapUnit": "B-5",
+      "position": {
+        "x": -3510.2927,
+        "y": 2027.0306,
+        "z": 320.33844
+      },
+      "reward": {
+        "actor": "Armor_RosaBikini_Head",
+        "name": "Star Sunglasses",
+        "caption": "Stylish sunglasses that are out of this world! Sure to make a cosmic splash at your next beach outing!",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "94d3793d1a4d7c28",
+      "hash": "0x94D3793D1A4D7C28",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/SkyIsland0069_Static.bcett.byml.zs",
+      "mapUnit": "E-1",
+      "position": {
+        "x": -891.48376,
+        "y": 1049.042,
+        "z": -3554.6848
+      },
+      "reward": {
+        "actor": "Armor_Minecraft_Lower",
+        "name": "Block Crafted Boots",
+        "caption": "Boots resembling Zelda\u0027s! The materials to Craft them were Mined in a faraway land. Exterior slows falling for more mobility in freefall. Would the additional mobility let you build something else?",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "094f357f2357e486",
+      "hash": "0x094F357F2357E486",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/StartIslandMerge2_Static.bcett.byml.zs",
+      "mapUnit": "F-6",
+      "position": {
+        "x": 344.92465,
+        "y": 2385.8281,
+        "z": 1763.7604
+      },
+      "reward": {
+        "actor": "Armor_DefaultNude_Lower",
+        "name": "Princess\u0027 New Clothes Dress",
+        "caption": "These clothes are said to be the finest in all the land. Increases defense, but you feel wind on your skin. The card in the box said only the pure see the cloth.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "094f357f23b3713e",
+      "hash": "0x094F357F23B3713E",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/StartIslandMerge2_Static.bcett.byml.zs",
+      "mapUnit": "F-6",
+      "position": {
+        "x": 419.23224,
+        "y": 2449.722,
+        "z": 1731.7258
+      },
+      "reward": {
+        "actor": "Armor_SlimeGirl_Head",
+        "name": "Chuchu Queen\u0027s Heart",
+        "caption": "The heart from a special Chuchu that you can absorb into yourself for special powers. This body is made for pleasure beyond your wildest dreams! You\u0027ve never been this wet~",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "094f357f244b92f3",
+      "hash": "0x094F357F244B92F3",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/StartIslandMerge2_Static.bcett.byml.zs",
+      "mapUnit": "F-6",
+      "position": {
+        "x": 788.3458,
+        "y": 1682.6495,
+        "z": 1385.8951
+      },
+      "reward": {
+        "actor": "Armor_1044_Upper",
+        "name": "Archaic Warm Knit Sweater",
+        "caption": "Warm sweater believed to be from a very long time ago. Despite the old look, it\u0027s made of heat-retaining materials.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "094f39ffa580203e",
+      "hash": "0x094F39FFA580203E",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/StartIslandMerge2_Static.bcett.byml.zs",
+      "mapUnit": "F-6",
+      "position": {
+        "x": 488.22626,
+        "y": 1559.7922,
+        "z": 1687.4491
+      },
+      "reward": {
+        "actor": "Armor_1044_Head",
+        "name": "Archaic Warm Hair Pendant",
+        "caption": "Warm pendant believed to be from a very long time ago. Despite the old look, it\u0027s made of heat-retaining materials.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0a40f06a84a82b7c",
+      "hash": "0x0A40F06A84A82B7C",
+      "layer": "sky",
+      "mapFile": "MainField/Sky/StartIslandMerge2_Static.bcett.byml.zs",
+      "mapUnit": "F-6",
+      "position": {
+        "x": 335.1802,
+        "y": 2387.0505,
+        "z": 1749.6265
+      },
+      "reward": {
+        "actor": "Armor_DefaultNude_Upper",
+        "name": "Princess\u0027 New Clothes Blouse",
+        "caption": "These clothes are said to be the finest in all the land. Increases defense, but you feel wind on your skin. The card in the box said only the pure see the cloth.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000780e71972a368",
+      "hash": "0x000780E71972A368",
+      "layer": "depths",
+      "mapFile": "MinusField/A-8_Static.bcett.byml.zs",
+      "mapUnit": "A-8",
+      "position": {
+        "x": -4299.772,
+        "y": -344.80713,
+        "z": 3695.0427
+      },
+      "reward": {
+        "actor": "Armor_1125_Lower",
+        "name": "Horriblin Breeches",
+        "caption": "Handmade Horriblin garments. Made to look just like the hairy legs and haunches of the real monster... Equip them to blend in with Horriblins.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000780e71972a712",
+      "hash": "0x000780E71972A712",
+      "layer": "depths",
+      "mapFile": "MinusField/A-8_Static.bcett.byml.zs",
+      "mapUnit": "A-8",
+      "position": {
+        "x": -4321.3696,
+        "y": -344.8071,
+        "z": 3695.0308
+      },
+      "reward": {
+        "actor": "Armor_1125_Upper",
+        "name": "Horriblin Chestwrap",
+        "caption": "Handmade Horriblin garments. Made to look just like the hairy chest and forearms of the real monster... Equip them to blend in with Horriblins.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0001b6568799b698",
+      "hash": "0x0001B6568799B698",
+      "layer": "depths",
+      "mapFile": "MinusField/B-6_Static.bcett.byml.zs",
+      "mapUnit": "B-6",
+      "position": {
+        "x": -3430.743,
+        "y": -674.8736,
+        "z": 1316.7406
+      },
+      "reward": {
+        "actor": "Armor_Doggy_Head",
+        "name": "Pet Play Ball",
+        "caption": "A ball made to have a lot of fun with! Take it in your mouth and present it to your \u0022master.\u0022 Bark!~",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0001b6568799b734",
+      "hash": "0x0001B6568799B734",
+      "layer": "depths",
+      "mapFile": "MinusField/B-6_Static.bcett.byml.zs",
+      "mapUnit": "B-6",
+      "position": {
+        "x": -3446.2542,
+        "y": -675.007,
+        "z": 1317.4594
+      },
+      "reward": {
+        "actor": "Armor_Doggy_Upper",
+        "name": "Pet Play Leash",
+        "caption": "A leash made to have a lot of fun with! Good girls will follow where their master guides them to go. Woof!~",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0001b6568799b78c",
+      "hash": "0x0001B6568799B78C",
+      "layer": "depths",
+      "mapFile": "MinusField/B-6_Static.bcett.byml.zs",
+      "mapUnit": "B-6",
+      "position": {
+        "x": -3448.1624,
+        "y": -674.84125,
+        "z": 1342.7195
+      },
+      "reward": {
+        "actor": "Armor_Doggy_Lower",
+        "name": "Pet Play Tail",
+        "caption": "A tail made to have a lot of fun with! If you\u0027re a really good girl, you should wag for your \u0022master.\u0022 Pant~",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "000144287e288500",
+      "hash": "0x000144287E288500",
+      "layer": "depths",
+      "mapFile": "MinusField/C-5_Static.bcett.byml.zs",
+      "mapUnit": "C-5",
+      "position": {
+        "x": -2280.7444,
+        "y": -688.8638,
+        "z": 298.55215
+      },
+      "reward": {
+        "actor": "Armor_MysticBunny_Head",
+        "name": "Reverse Blupee Maedate",
+        "caption": "Magical equipment made from harnessing the power of the mystical Blupee. Shields from harm using rupees.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "000144287e2886e8",
+      "hash": "0x000144287E2886E8",
+      "layer": "depths",
+      "mapFile": "MinusField/C-5_Static.bcett.byml.zs",
+      "mapUnit": "C-5",
+      "position": {
+        "x": -2299.4785,
+        "y": -678.93115,
+        "z": 395.73862
+      },
+      "reward": {
+        "actor": "Armor_MysticBunny_Upper",
+        "name": "Reverse Blupee Sode",
+        "caption": "Magical equipment made from harnessing the power of the mystical Blupee. Shields from harm using rupees.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000144287e288862",
+      "hash": "0x000144287E288862",
+      "layer": "depths",
+      "mapFile": "MinusField/C-5_Static.bcett.byml.zs",
+      "mapUnit": "C-5",
+      "position": {
+        "x": -2264.6365,
+        "y": -688.25806,
+        "z": 326.27194
+      },
+      "reward": {
+        "actor": "Armor_MysticBunny_Lower",
+        "name": "Reverse Blupee Waraji",
+        "caption": "Magical equipment made from harnessing the power of the mystical Blupee. Shields from harm using rupees.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0000c7869acb08a0",
+      "hash": "0x0000C7869ACB08A0",
+      "layer": "depths",
+      "mapFile": "MinusField/D-2_Static.bcett.byml.zs",
+      "mapUnit": "D-2",
+      "position": {
+        "x": -1063.8424,
+        "y": -165.86685,
+        "z": -2694.605
+      },
+      "reward": {
+        "actor": "Armor_116_Head",
+        "name": "Glasses of Memories",
+        "caption": "In ancient Hyrule, these glasses were only worn by one who was blessed by the Triforce of Wisdom. They radiate with knowledge.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00069c1de4e62bbc",
+      "hash": "0x00069C1DE4E62BBC",
+      "layer": "depths",
+      "mapFile": "MinusField/D-6_Static.bcett.byml.zs",
+      "mapUnit": "D-6",
+      "position": {
+        "x": -1203.561,
+        "y": -369.0943,
+        "z": 1227.2975
+      },
+      "reward": {
+        "actor": "Armor_056_Upper",
+        "name": "Lynel Breastplate",
+        "caption": "Handmade Lynel disguise. It\u0027s so well crafted, it can deceive a real Lynel. Equip it to blend with Lynels, but don\u0027t linger too long. Those beasts are smart.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00069c1de4e62e28",
+      "hash": "0x00069C1DE4E62E28",
+      "layer": "depths",
+      "mapFile": "MinusField/D-6_Static.bcett.byml.zs",
+      "mapUnit": "D-6",
+      "position": {
+        "x": -1136.6921,
+        "y": -369.09558,
+        "z": 1208.6487
+      },
+      "reward": {
+        "actor": "Armor_056_Lower",
+        "name": "Lynel Stuffed Leggings",
+        "caption": "Handmade Lynel disguise. It\u0027s so well crafted, it can deceive a real Lynel. Equip it to blend with Lynels, but don\u0027t linger too long. Those beasts are smart.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00034c7f7f5bdc5e",
+      "hash": "0x00034C7F7F5BDC5E",
+      "layer": "depths",
+      "mapFile": "MinusField/E-8_Static.bcett.byml.zs",
+      "mapUnit": "E-8",
+      "position": {
+        "x": -536.6373,
+        "y": -403.046,
+        "z": 3922.1094
+      },
+      "reward": {
+        "actor": "Armor_Succubus_Head",
+        "name": "Sultry Spirit Hairbows",
+        "caption": "Some believe these hairbows are inspirited by a malevolent entity. They\u0027re a rather sexy find.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "00034c7f7f5bdc68",
+      "hash": "0x00034C7F7F5BDC68",
+      "layer": "depths",
+      "mapFile": "MinusField/E-8_Static.bcett.byml.zs",
+      "mapUnit": "E-8",
+      "position": {
+        "x": -558.64526,
+        "y": -401.9128,
+        "z": 3920.2532
+      },
+      "reward": {
+        "actor": "Armor_Succubus_Upper",
+        "name": "Sultry Spirit Brassiere",
+        "caption": "Some believe this brassiere is inspirited by a malevolent entity. It\u0027s a rather sexy find.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00034c7f7f5bdcba",
+      "hash": "0x00034C7F7F5BDCBA",
+      "layer": "depths",
+      "mapFile": "MinusField/E-8_Static.bcett.byml.zs",
+      "mapUnit": "E-8",
+      "position": {
+        "x": -581.94006,
+        "y": -402.88388,
+        "z": 3928.5166
+      },
+      "reward": {
+        "actor": "Armor_Succubus_Lower",
+        "name": "Sultry Spirit Lingerie",
+        "caption": "Some believe this lingerie is inspirited by a malevolent entity. It\u0027s a rather sexy find.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0001a10f2e9d7750",
+      "hash": "0x0001A10F2E9D7750",
+      "layer": "depths",
+      "mapFile": "MinusField/F-6_Static.bcett.byml.zs",
+      "mapUnit": "F-6",
+      "position": {
+        "x": 443.26285,
+        "y": -367.91052,
+        "z": 1368.2755
+      },
+      "reward": {
+        "actor": "Armor_177B_Head",
+        "name": "Ravio\u0027s Bent Bunny Ears",
+        "caption": "Bunny ears of a traveling merchant who had bracelets that could turn the wearer into a painting. Wearing them increases your sideways climbing speed. They\u0027re a rather rare find.",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0001a10f2e9d7912",
+      "hash": "0x0001A10F2E9D7912",
+      "layer": "depths",
+      "mapFile": "MinusField/F-6_Static.bcett.byml.zs",
+      "mapUnit": "F-6",
+      "position": {
+        "x": 627.90137,
+        "y": -360.1841,
+        "z": 1138.521
+      },
+      "reward": {
+        "actor": "Armor_177_Lower",
+        "name": "Ravio\u0027s Bunny Suit Stockings",
+        "caption": "Bunny suit of a traveling merchant who had bracelets that could turn the wearer into a painting. Wearing it increases your sideways climbing speed. It\u0027s a rather rare find.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0001a10f2e9d7a54",
+      "hash": "0x0001A10F2E9D7A54",
+      "layer": "depths",
+      "mapFile": "MinusField/F-6_Static.bcett.byml.zs",
+      "mapUnit": "F-6",
+      "position": {
+        "x": 537.38873,
+        "y": -357.89294,
+        "z": 1263.0203
+      },
+      "reward": {
+        "actor": "Armor_177_Upper",
+        "name": "Ravio\u0027s Bunny Suit Bodice",
+        "caption": "Bunny suit of a traveling merchant who had bracelets that could turn the wearer into a painting. Wearing it increases your sideways climbing speed. It\u0027s a rather rare find.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "00067bdf953ed87c",
+      "hash": "0x00067BDF953ED87C",
+      "layer": "depths",
+      "mapFile": "MinusField/H-1_Static.bcett.byml.zs",
+      "mapUnit": "H-1",
+      "position": {
+        "x": 2107.8838,
+        "y": -733.44885,
+        "z": -3237.444
+      },
+      "reward": {
+        "actor": "Armor_045_Lower",
+        "name": "Moblin Legwraps",
+        "caption": "Handmade Moblin clothing. Designed to replicate the distinct style, animalistic tears and rough fabric. Equip it to blend in with Moblins.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "00067bdf953edd88",
+      "hash": "0x00067BDF953EDD88",
+      "layer": "depths",
+      "mapFile": "MinusField/H-1_Static.bcett.byml.zs",
+      "mapUnit": "H-1",
+      "position": {
+        "x": 2208.6584,
+        "y": -733.4551,
+        "z": -3187.4285
+      },
+      "reward": {
+        "actor": "Armor_045_Upper",
+        "name": "Moblin Chestcloth",
+        "caption": "Handmade Moblin clothing. Designed to replicate the distinct style, animalistic tears and rough fabric. Equip it to blend in with Moblins.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0004eb0793ce95de",
+      "hash": "0x0004EB0793CE95DE",
+      "layer": "depths",
+      "mapFile": "MinusField/H-6_Static.bcett.byml.zs",
+      "mapUnit": "H-6",
+      "position": {
+        "x": 2205.9202,
+        "y": -356.12558,
+        "z": 1849.7234
+      },
+      "reward": {
+        "actor": "Armor_055_Upper",
+        "name": "Lizalfos Jumper",
+        "caption": "Kilton\u0027s handmade Lizalfos jumper. It\u0027s designed to replicate even the scaly hides of the Lizalfos. Equip it to blend in with Lizalfos.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "000d7a8284eff5e4",
+      "hash": "0x000D7A8284EFF5E4",
+      "layer": "depths",
+      "mapFile": "MinusField/I-2_Static.bcett.byml.zs",
+      "mapUnit": "I-2",
+      "position": {
+        "x": 3696.057,
+        "y": -311.0546,
+        "z": -2593.566
+      },
+      "reward": {
+        "actor": "Armor_116_Lower",
+        "name": "Socks of Memories",
+        "caption": "In ancient Hyrule, these socks could only be worn by one who was blessed by the Triforce of Wisdom. They radiate with knowledge.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0000a822e4d08ce0",
+      "hash": "0x0000A822E4D08CE0",
+      "layer": "depths",
+      "mapFile": "MinusField/I-4_Static.bcett.byml.zs",
+      "mapUnit": "I-4",
+      "position": {
+        "x": 3282.6096,
+        "y": -630.9661,
+        "z": -572.6725
+      },
+      "reward": {
+        "actor": "Armor_LoruBikini_Upper",
+        "name": "Stylish Slingkini",
+        "caption": "Purah partnered with Cece to make swimwear using Sheikah technology that is on the cutting edge of fashion! Apparently Purah insisted on this design for the suit...",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0000a822e4d08db6",
+      "hash": "0x0000A822E4D08DB6",
+      "layer": "depths",
+      "mapFile": "MinusField/I-4_Static.bcett.byml.zs",
+      "mapUnit": "I-4",
+      "position": {
+        "x": 3304.891,
+        "y": -633.37524,
+        "z": -573.74304
+      },
+      "reward": {
+        "actor": "Armor_LoruBikini_Lower",
+        "name": "Stylish Wedge Heels",
+        "caption": "Purah partnered with Cece to make shoes using Sheikah technology that is on the cutting edge of fashion!",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0000a822e4d08e00",
+      "hash": "0x0000A822E4D08E00",
+      "layer": "depths",
+      "mapFile": "MinusField/I-4_Static.bcett.byml.zs",
+      "mapUnit": "I-4",
+      "position": {
+        "x": 3291.7908,
+        "y": -633.75385,
+        "z": -578.50134
+      },
+      "reward": {
+        "actor": "Armor_LoruBikini_Head",
+        "name": "Stylish Sunglasses",
+        "caption": "Purah partnered with Cece to make glasses using Sheikah technology that is on the cutting edge of fashion!",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "0005fb0cd19dab64",
+      "hash": "0x0005FB0CD19DAB64",
+      "layer": "depths",
+      "mapFile": "MinusField/I-7_Static.bcett.byml.zs",
+      "mapUnit": "I-7",
+      "position": {
+        "x": 3393.8403,
+        "y": -464.96692,
+        "z": 2135.8657
+      },
+      "reward": {
+        "actor": "Armor_1076_Lower",
+        "name": "Cece Lace Stockings",
+        "caption": "An avant-garde masterpiece designed by Cece. Guaranteed to make the fashionistas\u0027 heads turn.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0005fb0cd19dac9a",
+      "hash": "0x0005FB0CD19DAC9A",
+      "layer": "depths",
+      "mapFile": "MinusField/I-7_Static.bcett.byml.zs",
+      "mapUnit": "I-7",
+      "position": {
+        "x": 3372.5693,
+        "y": -465.20526,
+        "z": 2153.66
+      },
+      "reward": {
+        "actor": "Armor_1076_Upper",
+        "name": "Cece Gown",
+        "caption": "An avant-garde masterpiece designed by Cece. Guaranteed to make the fashionistas\u0027 heads turn.",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0002a74b24db0eda",
+      "hash": "0x0002A74B24DB0EDA",
+      "layer": "depths",
+      "mapFile": "MinusField/I-8_Static.bcett.byml.zs",
+      "mapUnit": "I-8",
+      "position": {
+        "x": 3664.403,
+        "y": -362.04605,
+        "z": 3310.3342
+      },
+      "reward": {
+        "actor": "Armor_175B_Upper",
+        "name": "Lobster Bikini Top",
+        "caption": "Cute lobster bikini top. It\u0027s made in Lurelin Village for tourists to enjoy the beaches!",
+        "slot": "Upper"
+      }
+    },
+    {
+      "id": "0002a74b24db101c",
+      "hash": "0x0002A74B24DB101C",
+      "layer": "depths",
+      "mapFile": "MinusField/I-8_Static.bcett.byml.zs",
+      "mapUnit": "I-8",
+      "position": {
+        "x": 3666.2766,
+        "y": -333.9275,
+        "z": 3822.6318
+      },
+      "reward": {
+        "actor": "Armor_175_Lower",
+        "name": "Lobster Bikini Bottoms",
+        "caption": "Cute lobster bikini bottoms. They\u0027re made in Lurelin Village for tourists to enjoy the beaches!",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "0002a74b24db10e8",
+      "hash": "0x0002A74B24DB10E8",
+      "layer": "depths",
+      "mapFile": "MinusField/I-8_Static.bcett.byml.zs",
+      "mapUnit": "I-8",
+      "position": {
+        "x": 3656.2993,
+        "y": -333.9275,
+        "z": 3785.52
+      },
+      "reward": {
+        "actor": "Armor_175_Head",
+        "name": "Lobster Earrings",
+        "caption": "Cute lobster earrings. They\u0027re made in Lurelin Village for tourists to show their support!",
+        "slot": "Head"
+      }
+    },
+    {
+      "id": "001f4673064099b0",
+      "hash": "0x001F4673064099B0",
+      "layer": "depths",
+      "mapFile": "MinusField/J-8_Static.bcett.byml.zs",
+      "mapUnit": "J-8",
+      "position": {
+        "x": 4574.8423,
+        "y": -314.4742,
+        "z": 3577.3938
+      },
+      "reward": {
+        "actor": "Armor_022_Lower",
+        "name": "Bokoblin Disguise Legwear",
+        "caption": "Kilton\u0027s handmade Bokoblin outfit. Almost charming in a cute, monstrous way. Equip it to blend with Bokoblins.",
+        "slot": "Lower"
+      }
+    },
+    {
+      "id": "001f4673064099e0",
+      "hash": "0x001F4673064099E0",
+      "layer": "depths",
+      "mapFile": "MinusField/J-8_Static.bcett.byml.zs",
+      "mapUnit": "J-8",
+      "position": {
+        "x": 4599.1997,
+        "y": -314.4747,
+        "z": 3594.8438
+      },
+      "reward": {
+        "actor": "Armor_022_Upper",
+        "name": "Bokoblin Disguise Chestwrap",
+        "caption": "Kilton\u0027s handmade Bokoblin outfit. Almost charming in a cute, monstrous way. Equip it to blend with Bokoblins.",
+        "slot": "Upper"
+      }
+    }
+  ]
+}

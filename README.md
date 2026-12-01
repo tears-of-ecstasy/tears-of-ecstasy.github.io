@@ -1,6 +1,6 @@
 # BEFORE USING
 This site is made by a third party NOT AFFILIATED with the development of Zelda Gone Wild.  
-The site is a mirror of v1.0.0 of the documentation.  
+The site is a mirror of v1.0.5 of the documentation.  
 
 ## Info
 To comply with Github's Terms of Service, this website has been cleaned of all explicit assets.  
